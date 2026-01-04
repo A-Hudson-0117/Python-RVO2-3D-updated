@@ -18,14 +18,14 @@
             "RVO"
         ],
         "library_dirs": [
-            "build/RVO23D/src"
+            "build/RVO2_3D/src"
         ],
-        "name": "rvo23d",
+        "name": "rvo2_3d",
         "sources": [
-            "src/rvo23d.pyx"
+            "src/rvo2_3d.pyx"
         ]
     },
-    "module_name": "rvo23d"
+    "module_name": "rvo2_3d"
 }
 END: Cython Metadata */
 
@@ -1155,8 +1155,8 @@ static int __Pyx_init_co_variables(void) {
     #define __PYX_EXTERN_C extern "C++"
 #endif
 
-#define __PYX_HAVE__rvo23d
-#define __PYX_HAVE_API__rvo23d
+#define __PYX_HAVE__rvo2_3d
+#define __PYX_HAVE_API__rvo2_3d
 /* Early includes */
 #include "ios"
 #include "new"
@@ -1381,7 +1381,7 @@ static const char *__pyx_filename;
 /* #### Code section: filename_table ### */
 
 static const char* const __pyx_f[] = {
-  "src/rvo23d.pyx",
+  "src/rvo2_3d.pyx",
   "<stringsource>",
 };
 /* #### Code section: utility_code_proto_before_types ### */
@@ -1571,16 +1571,16 @@ static const char* const __pyx_f[] = {
 /* #### Code section: type_declarations ### */
 
 /*--- Type declarations ---*/
-struct __pyx_obj_6rvo23d_PyRVOSimulator;
+struct __pyx_obj_6rvo2_3d_PyRVOSimulator;
 
-/* "rvo23d.pyx":69
+/* "rvo2_3d.pyx":69
  * 
  * 
  * cdef class PyRVOSimulator:             # <<<<<<<<<<<<<<
  *     cdef RVOSimulator *thisptr
  * 
 */
-struct __pyx_obj_6rvo23d_PyRVOSimulator {
+struct __pyx_obj_6rvo2_3d_PyRVOSimulator {
   PyObject_HEAD
   RVO::RVOSimulator *thisptr;
 };
@@ -2386,47 +2386,47 @@ static int __Pyx_State_RemoveModule(void*);
 
 /* Module declarations from "libcpp" */
 
-/* Module declarations from "rvo23d" */
+/* Module declarations from "rvo2_3d" */
 /* #### Code section: typeinfo ### */
 /* #### Code section: before_global_var ### */
-#define __Pyx_MODULE_NAME "rvo23d"
-extern int __pyx_module_is_main_rvo23d;
-int __pyx_module_is_main_rvo23d = 0;
+#define __Pyx_MODULE_NAME "rvo2_3d"
+extern int __pyx_module_is_main_rvo2_3d;
+int __pyx_module_is_main_rvo2_3d = 0;
 
-/* Implementation of "rvo23d" */
+/* Implementation of "rvo2_3d" */
 /* #### Code section: global_var ### */
 /* #### Code section: string_decls ### */
 /* #### Code section: decls ### */
-static int __pyx_pf_6rvo23d_14PyRVOSimulator___cinit__(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, float __pyx_v_timeStep, float __pyx_v_neighborDist, size_t __pyx_v_maxNeighbors, float __pyx_v_timeHorizon, float __pyx_v_radius, float __pyx_v_maxSpeed, PyObject *__pyx_v_velocity); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, PyObject *__pyx_v_pos, PyObject *__pyx_v_neighborDist, PyObject *__pyx_v_maxNeighbors, PyObject *__pyx_v_timeHorizon, PyObject *__pyx_v_radius, PyObject *__pyx_v_maxSpeed, PyObject *__pyx_v_velocity); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_4doStep(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_6getAgentAgentNeighbor(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, size_t __pyx_v_neighbor_no); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_8getAgentMaxNeighbors(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_10getAgentMaxSpeed(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_12getAgentNeighborDist(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_14getAgentNumAgentNeighbors(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_16getAgentPosition(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_18getAgentPrefVelocity(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_20getAgentRadius(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_22getAgentTimeHorizon(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_24getAgentVelocity(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_26getGlobalTime(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_28getNumAgents(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_30getTimeStep(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_32setAgentDefaults(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, float __pyx_v_neighbor_dist, size_t __pyx_v_max_neighbors, float __pyx_v_time_horizon, float __pyx_v_radius, float __pyx_v_max_speed, PyObject *__pyx_v_velocity); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_34setAgentMaxNeighbors(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, size_t __pyx_v_max_neighbors); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_36setAgentMaxSpeed(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_max_speed); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_38setAgentNeighborDist(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_neighbor_dist); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_40setAgentNeighborDist(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_neighbor_dist); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_42setAgentPosition(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, PyObject *__pyx_v_position); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_44setAgentPrefVelocity(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, PyObject *__pyx_v_velocity); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_46setAgentRadius(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_radius); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_48setAgentTimeHorizon(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_time_horizon); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_50setAgentVelocity(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, PyObject *__pyx_v_velocity); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_52setTimeStep(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, float __pyx_v_time_step); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_54__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self); /* proto */
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_56__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
-static PyObject *__pyx_tp_new_6rvo23d_PyRVOSimulator(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
+static int __pyx_pf_6rvo2_3d_14PyRVOSimulator___cinit__(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, float __pyx_v_timeStep, float __pyx_v_neighborDist, size_t __pyx_v_maxNeighbors, float __pyx_v_timeHorizon, float __pyx_v_radius, float __pyx_v_maxSpeed, PyObject *__pyx_v_velocity); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, PyObject *__pyx_v_pos, PyObject *__pyx_v_neighborDist, PyObject *__pyx_v_maxNeighbors, PyObject *__pyx_v_timeHorizon, PyObject *__pyx_v_radius, PyObject *__pyx_v_maxSpeed, PyObject *__pyx_v_velocity); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_4doStep(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_6getAgentAgentNeighbor(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, size_t __pyx_v_neighbor_no); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_8getAgentMaxNeighbors(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_10getAgentMaxSpeed(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_12getAgentNeighborDist(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_14getAgentNumAgentNeighbors(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_16getAgentPosition(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_18getAgentPrefVelocity(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_20getAgentRadius(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_22getAgentTimeHorizon(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_24getAgentVelocity(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_26getGlobalTime(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_28getNumAgents(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_30getTimeStep(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_32setAgentDefaults(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, float __pyx_v_neighbor_dist, size_t __pyx_v_max_neighbors, float __pyx_v_time_horizon, float __pyx_v_radius, float __pyx_v_max_speed, PyObject *__pyx_v_velocity); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_34setAgentMaxNeighbors(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, size_t __pyx_v_max_neighbors); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_36setAgentMaxSpeed(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_max_speed); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_38setAgentNeighborDist(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_neighbor_dist); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_40setAgentNeighborDist(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_neighbor_dist); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_42setAgentPosition(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, PyObject *__pyx_v_position); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_44setAgentPrefVelocity(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, PyObject *__pyx_v_velocity); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_46setAgentRadius(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_radius); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_48setAgentTimeHorizon(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_time_horizon); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_50setAgentVelocity(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, PyObject *__pyx_v_velocity); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_52setTimeStep(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, float __pyx_v_time_step); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_54__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self); /* proto */
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_56__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state); /* proto */
+static PyObject *__pyx_tp_new_6rvo2_3d_PyRVOSimulator(PyTypeObject *t, PyObject *a, PyObject *k); /*proto*/
 /* #### Code section: late_includes ### */
 /* #### Code section: module_state ### */
 /* SmallCodeConfig */
@@ -2447,8 +2447,8 @@ typedef struct {
   PyObject *__pyx_empty_tuple;
   PyObject *__pyx_empty_bytes;
   PyObject *__pyx_empty_unicode;
-  PyObject *__pyx_type_6rvo23d_PyRVOSimulator;
-  PyTypeObject *__pyx_ptype_6rvo23d_PyRVOSimulator;
+  PyObject *__pyx_type_6rvo2_3d_PyRVOSimulator;
+  PyTypeObject *__pyx_ptype_6rvo2_3d_PyRVOSimulator;
   __Pyx_CachedCFunction __pyx_umethod_PyDict_Type_items;
   __Pyx_CachedCFunction __pyx_umethod_PyDict_Type_pop;
   __Pyx_CachedCFunction __pyx_umethod_PyDict_Type_values;
@@ -2506,7 +2506,7 @@ static __pyx_mstatetype * const __pyx_mstate_global = &__pyx_mstate_global_stati
 #define __pyx_kp_u_gc __pyx_string_tab[7]
 #define __pyx_kp_u_isenabled __pyx_string_tab[8]
 #define __pyx_kp_u_no_default___reduce___due_to_non __pyx_string_tab[9]
-#define __pyx_kp_u_src_rvo23d_pyx __pyx_string_tab[10]
+#define __pyx_kp_u_src_rvo2_3d_pyx __pyx_string_tab[10]
 #define __pyx_kp_u_stringsource __pyx_string_tab[11]
 #define __pyx_n_u_PyRVOSimulator __pyx_string_tab[12]
 #define __pyx_n_u_PyRVOSimulator___reduce_cython __pyx_string_tab[13]
@@ -2581,7 +2581,7 @@ static __pyx_mstatetype * const __pyx_mstate_global = &__pyx_mstate_global_stati
 #define __pyx_n_u_reduce __pyx_string_tab[82]
 #define __pyx_n_u_reduce_cython __pyx_string_tab[83]
 #define __pyx_n_u_reduce_ex __pyx_string_tab[84]
-#define __pyx_n_u_rvo23d __pyx_string_tab[85]
+#define __pyx_n_u_rvo2_3d __pyx_string_tab[85]
 #define __pyx_n_u_self __pyx_string_tab[86]
 #define __pyx_n_u_setAgentDefaults __pyx_string_tab[87]
 #define __pyx_n_u_setAgentMaxNeighbors __pyx_string_tab[88]
@@ -2643,8 +2643,8 @@ static CYTHON_SMALL_CODE int __pyx_m_clear(PyObject *m) {
   #if CYTHON_PEP489_MULTI_PHASE_INIT
   __Pyx_State_RemoveModule(NULL);
   #endif
-  Py_CLEAR(clear_module_state->__pyx_ptype_6rvo23d_PyRVOSimulator);
-  Py_CLEAR(clear_module_state->__pyx_type_6rvo23d_PyRVOSimulator);
+  Py_CLEAR(clear_module_state->__pyx_ptype_6rvo2_3d_PyRVOSimulator);
+  Py_CLEAR(clear_module_state->__pyx_type_6rvo2_3d_PyRVOSimulator);
   for (int i=0; i<4; ++i) { Py_CLEAR(clear_module_state->__pyx_tuple[i]); }
   for (int i=0; i<28; ++i) { Py_CLEAR(clear_module_state->__pyx_codeobj_tab[i]); }
   for (int i=0; i<132; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
@@ -2671,8 +2671,8 @@ static CYTHON_SMALL_CODE int __pyx_m_traverse(PyObject *m, visitproc visit, void
   __Pyx_VISIT_CONST(traverse_module_state->__pyx_empty_tuple);
   __Pyx_VISIT_CONST(traverse_module_state->__pyx_empty_bytes);
   __Pyx_VISIT_CONST(traverse_module_state->__pyx_empty_unicode);
-  Py_VISIT(traverse_module_state->__pyx_ptype_6rvo23d_PyRVOSimulator);
-  Py_VISIT(traverse_module_state->__pyx_type_6rvo23d_PyRVOSimulator);
+  Py_VISIT(traverse_module_state->__pyx_ptype_6rvo2_3d_PyRVOSimulator);
+  Py_VISIT(traverse_module_state->__pyx_type_6rvo2_3d_PyRVOSimulator);
   for (int i=0; i<4; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_tuple[i]); }
   for (int i=0; i<28; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_codeobj_tab[i]); }
   for (int i=0; i<132; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
@@ -2690,7 +2690,7 @@ return 0;
 #endif
 /* #### Code section: module_code ### */
 
-/* "rvo23d.pyx":72
+/* "rvo2_3d.pyx":72
  *     cdef RVOSimulator *thisptr
  * 
  *     def __cinit__(self, float timeStep, float neighborDist, size_t maxNeighbors,             # <<<<<<<<<<<<<<
@@ -2699,8 +2699,8 @@ return 0;
 */
 
 /* Python wrapper */
-static int __pyx_pw_6rvo23d_14PyRVOSimulator_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
-static int __pyx_pw_6rvo23d_14PyRVOSimulator_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
+static int __pyx_pw_6rvo2_3d_14PyRVOSimulator_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds); /*proto*/
+static int __pyx_pw_6rvo2_3d_14PyRVOSimulator_1__cinit__(PyObject *__pyx_v_self, PyObject *__pyx_args, PyObject *__pyx_kwds) {
   float __pyx_v_timeStep;
   float __pyx_v_neighborDist;
   size_t __pyx_v_maxNeighbors;
@@ -2763,7 +2763,7 @@ static int __pyx_pw_6rvo23d_14PyRVOSimulator_1__cinit__(PyObject *__pyx_v_self, 
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
       if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__cinit__", 0) < (0)) __PYX_ERR(0, 72, __pyx_L3_error)
 
-      /* "rvo23d.pyx":74
+      /* "rvo2_3d.pyx":74
  *     def __cinit__(self, float timeStep, float neighborDist, size_t maxNeighbors,
  *                   float timeHorizon, float radius,
  *                   float maxSpeed, tuple velocity=(0, 0, 0)):             # <<<<<<<<<<<<<<
@@ -2815,14 +2815,14 @@ static int __pyx_pw_6rvo23d_14PyRVOSimulator_1__cinit__(PyObject *__pyx_v_self, 
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.__cinit__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.__cinit__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return -1;
   __pyx_L4_argument_unpacking_done:;
   if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_velocity), (&PyTuple_Type), 1, "velocity", 1))) __PYX_ERR(0, 74, __pyx_L1_error)
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator___cinit__(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_timeStep, __pyx_v_neighborDist, __pyx_v_maxNeighbors, __pyx_v_timeHorizon, __pyx_v_radius, __pyx_v_maxSpeed, __pyx_v_velocity);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator___cinit__(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_timeStep, __pyx_v_neighborDist, __pyx_v_maxNeighbors, __pyx_v_timeHorizon, __pyx_v_radius, __pyx_v_maxSpeed, __pyx_v_velocity);
 
-  /* "rvo23d.pyx":72
+  /* "rvo2_3d.pyx":72
  *     cdef RVOSimulator *thisptr
  * 
  *     def __cinit__(self, float timeStep, float neighborDist, size_t maxNeighbors,             # <<<<<<<<<<<<<<
@@ -2847,7 +2847,7 @@ static int __pyx_pw_6rvo23d_14PyRVOSimulator_1__cinit__(PyObject *__pyx_v_self, 
   return __pyx_r;
 }
 
-static int __pyx_pf_6rvo23d_14PyRVOSimulator___cinit__(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, float __pyx_v_timeStep, float __pyx_v_neighborDist, size_t __pyx_v_maxNeighbors, float __pyx_v_timeHorizon, float __pyx_v_radius, float __pyx_v_maxSpeed, PyObject *__pyx_v_velocity) {
+static int __pyx_pf_6rvo2_3d_14PyRVOSimulator___cinit__(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, float __pyx_v_timeStep, float __pyx_v_neighborDist, size_t __pyx_v_maxNeighbors, float __pyx_v_timeHorizon, float __pyx_v_radius, float __pyx_v_maxSpeed, PyObject *__pyx_v_velocity) {
   RVO::Vector3 __pyx_v_c_velocity;
   int __pyx_r;
   __Pyx_RefNannyDeclarations
@@ -2861,7 +2861,7 @@ static int __pyx_pf_6rvo23d_14PyRVOSimulator___cinit__(struct __pyx_obj_6rvo23d_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__cinit__", 0);
 
-  /* "rvo23d.pyx":75
+  /* "rvo2_3d.pyx":75
  *                   float timeHorizon, float radius,
  *                   float maxSpeed, tuple velocity=(0, 0, 0)):
  *         cdef Vector3 c_velocity = Vector3(velocity[0], velocity[1], velocity[2])             # <<<<<<<<<<<<<<
@@ -2900,7 +2900,7 @@ static int __pyx_pf_6rvo23d_14PyRVOSimulator___cinit__(struct __pyx_obj_6rvo23d_
   }
   __pyx_v_c_velocity = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_5);
 
-  /* "rvo23d.pyx":77
+  /* "rvo2_3d.pyx":77
  *         cdef Vector3 c_velocity = Vector3(velocity[0], velocity[1], velocity[2])
  * 
  *         self.thisptr = new RVOSimulator(timeStep, neighborDist, maxNeighbors,             # <<<<<<<<<<<<<<
@@ -2909,7 +2909,7 @@ static int __pyx_pf_6rvo23d_14PyRVOSimulator___cinit__(struct __pyx_obj_6rvo23d_
 */
   __pyx_v_self->thisptr = new RVO::RVOSimulator(__pyx_v_timeStep, __pyx_v_neighborDist, __pyx_v_maxNeighbors, __pyx_v_timeHorizon, __pyx_v_radius, __pyx_v_maxSpeed, __pyx_v_c_velocity);
 
-  /* "rvo23d.pyx":72
+  /* "rvo2_3d.pyx":72
  *     cdef RVOSimulator *thisptr
  * 
  *     def __cinit__(self, float timeStep, float neighborDist, size_t maxNeighbors,             # <<<<<<<<<<<<<<
@@ -2922,14 +2922,14 @@ static int __pyx_pf_6rvo23d_14PyRVOSimulator___cinit__(struct __pyx_obj_6rvo23d_
   goto __pyx_L0;
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.__cinit__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.__cinit__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = -1;
   __pyx_L0:;
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":81
+/* "rvo2_3d.pyx":81
  *                                         maxSpeed, c_velocity)
  * 
  *     def addAgent(self, tuple pos, neighborDist=None,             # <<<<<<<<<<<<<<
@@ -2938,15 +2938,15 @@ static int __pyx_pf_6rvo23d_14PyRVOSimulator___cinit__(struct __pyx_obj_6rvo23d_
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_3addAgent(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_3addAgent(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_3addAgent = {"addAgent", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_3addAgent, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_3addAgent(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_3addAgent = {"addAgent", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_3addAgent, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_3addAgent(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -3020,7 +3020,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "addAgent", 0) < (0)) __PYX_ERR(0, 81, __pyx_L3_error)
       if (!values[1]) values[1] = __Pyx_NewRef(((PyObject *)Py_None));
 
-      /* "rvo23d.pyx":82
+      /* "rvo2_3d.pyx":82
  * 
  *     def addAgent(self, tuple pos, neighborDist=None,
  *                  maxNeighbors=None, timeHorizon=None,             # <<<<<<<<<<<<<<
@@ -3030,7 +3030,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       if (!values[2]) values[2] = __Pyx_NewRef(((PyObject *)Py_None));
       if (!values[3]) values[3] = __Pyx_NewRef(((PyObject *)Py_None));
 
-      /* "rvo23d.pyx":83
+      /* "rvo2_3d.pyx":83
  *     def addAgent(self, tuple pos, neighborDist=None,
  *                  maxNeighbors=None, timeHorizon=None,
  *                  radius=None, maxSpeed=None,             # <<<<<<<<<<<<<<
@@ -3040,7 +3040,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       if (!values[4]) values[4] = __Pyx_NewRef(((PyObject *)Py_None));
       if (!values[5]) values[5] = __Pyx_NewRef(((PyObject *)Py_None));
 
-      /* "rvo23d.pyx":84
+      /* "rvo2_3d.pyx":84
  *                  maxNeighbors=None, timeHorizon=None,
  *                  radius=None, maxSpeed=None,
  *                  velocity=None):             # <<<<<<<<<<<<<<
@@ -3084,7 +3084,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
         default: goto __pyx_L5_argtuple_error;
       }
 
-      /* "rvo23d.pyx":81
+      /* "rvo2_3d.pyx":81
  *                                         maxSpeed, c_velocity)
  * 
  *     def addAgent(self, tuple pos, neighborDist=None,             # <<<<<<<<<<<<<<
@@ -3093,7 +3093,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
 */
       if (!values[1]) values[1] = __Pyx_NewRef(((PyObject *)Py_None));
 
-      /* "rvo23d.pyx":82
+      /* "rvo2_3d.pyx":82
  * 
  *     def addAgent(self, tuple pos, neighborDist=None,
  *                  maxNeighbors=None, timeHorizon=None,             # <<<<<<<<<<<<<<
@@ -3103,7 +3103,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       if (!values[2]) values[2] = __Pyx_NewRef(((PyObject *)Py_None));
       if (!values[3]) values[3] = __Pyx_NewRef(((PyObject *)Py_None));
 
-      /* "rvo23d.pyx":83
+      /* "rvo2_3d.pyx":83
  *     def addAgent(self, tuple pos, neighborDist=None,
  *                  maxNeighbors=None, timeHorizon=None,
  *                  radius=None, maxSpeed=None,             # <<<<<<<<<<<<<<
@@ -3113,7 +3113,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       if (!values[4]) values[4] = __Pyx_NewRef(((PyObject *)Py_None));
       if (!values[5]) values[5] = __Pyx_NewRef(((PyObject *)Py_None));
 
-      /* "rvo23d.pyx":84
+      /* "rvo2_3d.pyx":84
  *                  maxNeighbors=None, timeHorizon=None,
  *                  radius=None, maxSpeed=None,
  *                  velocity=None):             # <<<<<<<<<<<<<<
@@ -3139,14 +3139,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.addAgent", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.addAgent", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
   if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_pos), (&PyTuple_Type), 1, "pos", 1))) __PYX_ERR(0, 81, __pyx_L1_error)
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_pos, __pyx_v_neighborDist, __pyx_v_maxNeighbors, __pyx_v_timeHorizon, __pyx_v_radius, __pyx_v_maxSpeed, __pyx_v_velocity);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_2addAgent(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_pos, __pyx_v_neighborDist, __pyx_v_maxNeighbors, __pyx_v_timeHorizon, __pyx_v_radius, __pyx_v_maxSpeed, __pyx_v_velocity);
 
-  /* "rvo23d.pyx":81
+  /* "rvo2_3d.pyx":81
  *                                         maxSpeed, c_velocity)
  * 
  *     def addAgent(self, tuple pos, neighborDist=None,             # <<<<<<<<<<<<<<
@@ -3171,7 +3171,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, PyObject *__pyx_v_pos, PyObject *__pyx_v_neighborDist, PyObject *__pyx_v_maxNeighbors, PyObject *__pyx_v_timeHorizon, PyObject *__pyx_v_radius, PyObject *__pyx_v_maxSpeed, PyObject *__pyx_v_velocity) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, PyObject *__pyx_v_pos, PyObject *__pyx_v_neighborDist, PyObject *__pyx_v_maxNeighbors, PyObject *__pyx_v_timeHorizon, PyObject *__pyx_v_radius, PyObject *__pyx_v_maxSpeed, PyObject *__pyx_v_velocity) {
   RVO::Vector3 __pyx_v_c_pos;
   RVO::Vector3 __pyx_v_c_velocity;
   size_t __pyx_v_agent_nr;
@@ -3192,7 +3192,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("addAgent", 0);
 
-  /* "rvo23d.pyx":85
+  /* "rvo2_3d.pyx":85
  *                  radius=None, maxSpeed=None,
  *                  velocity=None):
  *         cdef Vector3 c_pos = Vector3(pos[0], pos[1], pos[2])             # <<<<<<<<<<<<<<
@@ -3231,7 +3231,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
   }
   __pyx_v_c_pos = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_5);
 
-  /* "rvo23d.pyx":88
+  /* "rvo2_3d.pyx":88
  *         cdef Vector3 c_velocity
  * 
  *         if neighborDist is not None and velocity is None:             # <<<<<<<<<<<<<<
@@ -3249,7 +3249,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
   __pyx_L4_bool_binop_done:;
   if (unlikely(__pyx_t_6)) {
 
-    /* "rvo23d.pyx":89
+    /* "rvo2_3d.pyx":89
  * 
  *         if neighborDist is not None and velocity is None:
  *             raise ValueError("Either pass only 'pos', or pass all parameters.")             # <<<<<<<<<<<<<<
@@ -3269,7 +3269,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     __PYX_ERR(0, 89, __pyx_L1_error)
 
-    /* "rvo23d.pyx":88
+    /* "rvo2_3d.pyx":88
  *         cdef Vector3 c_velocity
  * 
  *         if neighborDist is not None and velocity is None:             # <<<<<<<<<<<<<<
@@ -3278,7 +3278,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
 */
   }
 
-  /* "rvo23d.pyx":91
+  /* "rvo2_3d.pyx":91
  *             raise ValueError("Either pass only 'pos', or pass all parameters.")
  * 
  *         if neighborDist is None:             # <<<<<<<<<<<<<<
@@ -3288,7 +3288,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
   __pyx_t_6 = (__pyx_v_neighborDist == Py_None);
   if (__pyx_t_6) {
 
-    /* "rvo23d.pyx":92
+    /* "rvo2_3d.pyx":92
  * 
  *         if neighborDist is None:
  *             agent_nr = self.thisptr.addAgent(c_pos)             # <<<<<<<<<<<<<<
@@ -3297,7 +3297,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
 */
     __pyx_v_agent_nr = __pyx_v_self->thisptr->addAgent(__pyx_v_c_pos);
 
-    /* "rvo23d.pyx":91
+    /* "rvo2_3d.pyx":91
  *             raise ValueError("Either pass only 'pos', or pass all parameters.")
  * 
  *         if neighborDist is None:             # <<<<<<<<<<<<<<
@@ -3307,7 +3307,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
     goto __pyx_L6;
   }
 
-  /* "rvo23d.pyx":94
+  /* "rvo2_3d.pyx":94
  *             agent_nr = self.thisptr.addAgent(c_pos)
  *         else:
  *             c_velocity = Vector3(velocity[0], velocity[1], velocity[2])             # <<<<<<<<<<<<<<
@@ -3335,7 +3335,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
     }
     __pyx_v_c_velocity = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_5);
 
-    /* "rvo23d.pyx":95
+    /* "rvo2_3d.pyx":95
  *         else:
  *             c_velocity = Vector3(velocity[0], velocity[1], velocity[2])
  *             agent_nr = self.thisptr.addAgent(c_pos, neighborDist,             # <<<<<<<<<<<<<<
@@ -3344,7 +3344,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
 */
     __pyx_t_2 = __Pyx_PyFloat_AsFloat(__pyx_v_neighborDist); if (unlikely((__pyx_t_2 == (float)-1) && PyErr_Occurred())) __PYX_ERR(0, 95, __pyx_L1_error)
 
-    /* "rvo23d.pyx":96
+    /* "rvo2_3d.pyx":96
  *             c_velocity = Vector3(velocity[0], velocity[1], velocity[2])
  *             agent_nr = self.thisptr.addAgent(c_pos, neighborDist,
  *                                              maxNeighbors, timeHorizon,             # <<<<<<<<<<<<<<
@@ -3354,7 +3354,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
     __pyx_t_9 = __Pyx_PyLong_As_size_t(__pyx_v_maxNeighbors); if (unlikely((__pyx_t_9 == (size_t)-1) && PyErr_Occurred())) __PYX_ERR(0, 96, __pyx_L1_error)
     __pyx_t_3 = __Pyx_PyFloat_AsFloat(__pyx_v_timeHorizon); if (unlikely((__pyx_t_3 == (float)-1) && PyErr_Occurred())) __PYX_ERR(0, 96, __pyx_L1_error)
 
-    /* "rvo23d.pyx":97
+    /* "rvo2_3d.pyx":97
  *             agent_nr = self.thisptr.addAgent(c_pos, neighborDist,
  *                                              maxNeighbors, timeHorizon,
  *                                              radius, maxSpeed,             # <<<<<<<<<<<<<<
@@ -3364,7 +3364,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
     __pyx_t_4 = __Pyx_PyFloat_AsFloat(__pyx_v_radius); if (unlikely((__pyx_t_4 == (float)-1) && PyErr_Occurred())) __PYX_ERR(0, 97, __pyx_L1_error)
     __pyx_t_10 = __Pyx_PyFloat_AsFloat(__pyx_v_maxSpeed); if (unlikely((__pyx_t_10 == (float)-1) && PyErr_Occurred())) __PYX_ERR(0, 97, __pyx_L1_error)
 
-    /* "rvo23d.pyx":95
+    /* "rvo2_3d.pyx":95
  *         else:
  *             c_velocity = Vector3(velocity[0], velocity[1], velocity[2])
  *             agent_nr = self.thisptr.addAgent(c_pos, neighborDist,             # <<<<<<<<<<<<<<
@@ -3375,7 +3375,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
   }
   __pyx_L6:;
 
-  /* "rvo23d.pyx":100
+  /* "rvo2_3d.pyx":100
  *                                              c_velocity)
  * 
  *         if agent_nr == RVO3D_ERROR:             # <<<<<<<<<<<<<<
@@ -3385,7 +3385,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
   __pyx_t_6 = (__pyx_v_agent_nr == RVO::RVO3D_ERROR);
   if (unlikely(__pyx_t_6)) {
 
-    /* "rvo23d.pyx":101
+    /* "rvo2_3d.pyx":101
  * 
  *         if agent_nr == RVO3D_ERROR:
  *             raise RuntimeError('Error adding agent to RVO simulation')             # <<<<<<<<<<<<<<
@@ -3405,7 +3405,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
     __PYX_ERR(0, 101, __pyx_L1_error)
 
-    /* "rvo23d.pyx":100
+    /* "rvo2_3d.pyx":100
  *                                              c_velocity)
  * 
  *         if agent_nr == RVO3D_ERROR:             # <<<<<<<<<<<<<<
@@ -3414,7 +3414,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
 */
   }
 
-  /* "rvo23d.pyx":103
+  /* "rvo2_3d.pyx":103
  *             raise RuntimeError('Error adding agent to RVO simulation')
  * 
  *         return agent_nr             # <<<<<<<<<<<<<<
@@ -3428,7 +3428,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "rvo23d.pyx":81
+  /* "rvo2_3d.pyx":81
  *                                         maxSpeed, c_velocity)
  * 
  *     def addAgent(self, tuple pos, neighborDist=None,             # <<<<<<<<<<<<<<
@@ -3440,7 +3440,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
   __Pyx_XDECREF(__pyx_t_8);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.addAgent", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.addAgent", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -3448,7 +3448,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":105
+/* "rvo2_3d.pyx":105
  *         return agent_nr
  * 
  *     def doStep(self):             # <<<<<<<<<<<<<<
@@ -3457,15 +3457,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_2addAgent(struct __pyx_obj_6r
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_5doStep(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_5doStep(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_5doStep = {"doStep", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_5doStep, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_5doStep(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_5doStep = {"doStep", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_5doStep, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_5doStep(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -3491,19 +3491,19 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   const Py_ssize_t __pyx_kwds_len = unlikely(__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
   if (unlikely(__pyx_kwds_len < 0)) return NULL;
   if (unlikely(__pyx_kwds_len > 0)) {__Pyx_RejectKeywords("doStep", __pyx_kwds); return NULL;}
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_4doStep(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self));
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_4doStep(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_4doStep(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_4doStep(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("doStep", 0);
 
-  /* "rvo23d.pyx":106
+  /* "rvo2_3d.pyx":106
  * 
  *     def doStep(self):
  *         with nogil:             # <<<<<<<<<<<<<<
@@ -3516,7 +3516,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_4doStep(struct __pyx_obj_6rvo
       __Pyx_FastGIL_Remember();
       /*try:*/ {
 
-        /* "rvo23d.pyx":107
+        /* "rvo2_3d.pyx":107
  *     def doStep(self):
  *         with nogil:
  *             self.thisptr.doStep()             # <<<<<<<<<<<<<<
@@ -3526,7 +3526,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_4doStep(struct __pyx_obj_6rvo
         __pyx_v_self->thisptr->doStep();
       }
 
-      /* "rvo23d.pyx":106
+      /* "rvo2_3d.pyx":106
  * 
  *     def doStep(self):
  *         with nogil:             # <<<<<<<<<<<<<<
@@ -3543,7 +3543,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_4doStep(struct __pyx_obj_6rvo
       }
   }
 
-  /* "rvo23d.pyx":105
+  /* "rvo2_3d.pyx":105
  *         return agent_nr
  * 
  *     def doStep(self):             # <<<<<<<<<<<<<<
@@ -3558,7 +3558,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_4doStep(struct __pyx_obj_6rvo
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":109
+/* "rvo2_3d.pyx":109
  *             self.thisptr.doStep()
  * 
  *     def getAgentAgentNeighbor(self, size_t agent_no, size_t neighbor_no):             # <<<<<<<<<<<<<<
@@ -3567,15 +3567,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_4doStep(struct __pyx_obj_6rvo
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_7getAgentAgentNeighbor(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_7getAgentAgentNeighbor(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_7getAgentAgentNeighbor = {"getAgentAgentNeighbor", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_7getAgentAgentNeighbor, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_7getAgentAgentNeighbor(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_7getAgentAgentNeighbor = {"getAgentAgentNeighbor", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_7getAgentAgentNeighbor, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_7getAgentAgentNeighbor(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -3645,11 +3645,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentAgentNeighbor", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentAgentNeighbor", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_6getAgentAgentNeighbor(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_neighbor_no);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_6getAgentAgentNeighbor(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_neighbor_no);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -3659,7 +3659,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_6getAgentAgentNeighbor(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, size_t __pyx_v_neighbor_no) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_6getAgentAgentNeighbor(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, size_t __pyx_v_neighbor_no) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -3668,7 +3668,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_6getAgentAgentNeighbor(struct
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("getAgentAgentNeighbor", 0);
 
-  /* "rvo23d.pyx":110
+  /* "rvo2_3d.pyx":110
  * 
  *     def getAgentAgentNeighbor(self, size_t agent_no, size_t neighbor_no):
  *         return self.thisptr.getAgentAgentNeighbor(agent_no, neighbor_no)             # <<<<<<<<<<<<<<
@@ -3682,7 +3682,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_6getAgentAgentNeighbor(struct
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "rvo23d.pyx":109
+  /* "rvo2_3d.pyx":109
  *             self.thisptr.doStep()
  * 
  *     def getAgentAgentNeighbor(self, size_t agent_no, size_t neighbor_no):             # <<<<<<<<<<<<<<
@@ -3693,7 +3693,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_6getAgentAgentNeighbor(struct
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentAgentNeighbor", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentAgentNeighbor", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -3701,7 +3701,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_6getAgentAgentNeighbor(struct
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":111
+/* "rvo2_3d.pyx":111
  *     def getAgentAgentNeighbor(self, size_t agent_no, size_t neighbor_no):
  *         return self.thisptr.getAgentAgentNeighbor(agent_no, neighbor_no)
  *     def getAgentMaxNeighbors(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -3710,15 +3710,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_6getAgentAgentNeighbor(struct
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_9getAgentMaxNeighbors(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_9getAgentMaxNeighbors(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_9getAgentMaxNeighbors = {"getAgentMaxNeighbors", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_9getAgentMaxNeighbors, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_9getAgentMaxNeighbors(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_9getAgentMaxNeighbors = {"getAgentMaxNeighbors", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_9getAgentMaxNeighbors, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_9getAgentMaxNeighbors(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -3780,11 +3780,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentMaxNeighbors", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentMaxNeighbors", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_8getAgentMaxNeighbors(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_8getAgentMaxNeighbors(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -3794,7 +3794,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_8getAgentMaxNeighbors(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_8getAgentMaxNeighbors(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -3803,7 +3803,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_8getAgentMaxNeighbors(struct 
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("getAgentMaxNeighbors", 0);
 
-  /* "rvo23d.pyx":112
+  /* "rvo2_3d.pyx":112
  *         return self.thisptr.getAgentAgentNeighbor(agent_no, neighbor_no)
  *     def getAgentMaxNeighbors(self, size_t agent_no):
  *         return self.thisptr.getAgentMaxNeighbors(agent_no)             # <<<<<<<<<<<<<<
@@ -3817,7 +3817,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_8getAgentMaxNeighbors(struct 
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "rvo23d.pyx":111
+  /* "rvo2_3d.pyx":111
  *     def getAgentAgentNeighbor(self, size_t agent_no, size_t neighbor_no):
  *         return self.thisptr.getAgentAgentNeighbor(agent_no, neighbor_no)
  *     def getAgentMaxNeighbors(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -3828,7 +3828,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_8getAgentMaxNeighbors(struct 
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentMaxNeighbors", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentMaxNeighbors", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -3836,7 +3836,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_8getAgentMaxNeighbors(struct 
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":113
+/* "rvo2_3d.pyx":113
  *     def getAgentMaxNeighbors(self, size_t agent_no):
  *         return self.thisptr.getAgentMaxNeighbors(agent_no)
  *     def getAgentMaxSpeed(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -3845,15 +3845,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_8getAgentMaxNeighbors(struct 
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_11getAgentMaxSpeed(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_11getAgentMaxSpeed(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_11getAgentMaxSpeed = {"getAgentMaxSpeed", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_11getAgentMaxSpeed, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_11getAgentMaxSpeed(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_11getAgentMaxSpeed = {"getAgentMaxSpeed", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_11getAgentMaxSpeed, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_11getAgentMaxSpeed(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -3915,11 +3915,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentMaxSpeed", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentMaxSpeed", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_10getAgentMaxSpeed(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_10getAgentMaxSpeed(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -3929,7 +3929,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_10getAgentMaxSpeed(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_10getAgentMaxSpeed(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -3938,7 +3938,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_10getAgentMaxSpeed(struct __p
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("getAgentMaxSpeed", 0);
 
-  /* "rvo23d.pyx":114
+  /* "rvo2_3d.pyx":114
  *         return self.thisptr.getAgentMaxNeighbors(agent_no)
  *     def getAgentMaxSpeed(self, size_t agent_no):
  *         return self.thisptr.getAgentMaxSpeed(agent_no)             # <<<<<<<<<<<<<<
@@ -3952,7 +3952,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_10getAgentMaxSpeed(struct __p
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "rvo23d.pyx":113
+  /* "rvo2_3d.pyx":113
  *     def getAgentMaxNeighbors(self, size_t agent_no):
  *         return self.thisptr.getAgentMaxNeighbors(agent_no)
  *     def getAgentMaxSpeed(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -3963,7 +3963,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_10getAgentMaxSpeed(struct __p
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentMaxSpeed", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentMaxSpeed", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -3971,7 +3971,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_10getAgentMaxSpeed(struct __p
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":115
+/* "rvo2_3d.pyx":115
  *     def getAgentMaxSpeed(self, size_t agent_no):
  *         return self.thisptr.getAgentMaxSpeed(agent_no)
  *     def getAgentNeighborDist(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -3980,15 +3980,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_10getAgentMaxSpeed(struct __p
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_13getAgentNeighborDist(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_13getAgentNeighborDist(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_13getAgentNeighborDist = {"getAgentNeighborDist", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_13getAgentNeighborDist, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_13getAgentNeighborDist(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_13getAgentNeighborDist = {"getAgentNeighborDist", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_13getAgentNeighborDist, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_13getAgentNeighborDist(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -4050,11 +4050,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentNeighborDist", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentNeighborDist", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_12getAgentNeighborDist(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_12getAgentNeighborDist(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -4064,7 +4064,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_12getAgentNeighborDist(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_12getAgentNeighborDist(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -4073,7 +4073,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_12getAgentNeighborDist(struct
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("getAgentNeighborDist", 0);
 
-  /* "rvo23d.pyx":116
+  /* "rvo2_3d.pyx":116
  *         return self.thisptr.getAgentMaxSpeed(agent_no)
  *     def getAgentNeighborDist(self, size_t agent_no):
  *         return self.thisptr.getAgentNeighborDist(agent_no)             # <<<<<<<<<<<<<<
@@ -4087,7 +4087,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_12getAgentNeighborDist(struct
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "rvo23d.pyx":115
+  /* "rvo2_3d.pyx":115
  *     def getAgentMaxSpeed(self, size_t agent_no):
  *         return self.thisptr.getAgentMaxSpeed(agent_no)
  *     def getAgentNeighborDist(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -4098,7 +4098,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_12getAgentNeighborDist(struct
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentNeighborDist", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentNeighborDist", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -4106,7 +4106,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_12getAgentNeighborDist(struct
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":117
+/* "rvo2_3d.pyx":117
  *     def getAgentNeighborDist(self, size_t agent_no):
  *         return self.thisptr.getAgentNeighborDist(agent_no)
  *     def getAgentNumAgentNeighbors(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -4115,15 +4115,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_12getAgentNeighborDist(struct
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_15getAgentNumAgentNeighbors(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_15getAgentNumAgentNeighbors(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_15getAgentNumAgentNeighbors = {"getAgentNumAgentNeighbors", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_15getAgentNumAgentNeighbors, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_15getAgentNumAgentNeighbors(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_15getAgentNumAgentNeighbors = {"getAgentNumAgentNeighbors", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_15getAgentNumAgentNeighbors, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_15getAgentNumAgentNeighbors(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -4185,11 +4185,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentNumAgentNeighbors", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentNumAgentNeighbors", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_14getAgentNumAgentNeighbors(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_14getAgentNumAgentNeighbors(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -4199,7 +4199,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_14getAgentNumAgentNeighbors(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_14getAgentNumAgentNeighbors(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -4208,7 +4208,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_14getAgentNumAgentNeighbors(s
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("getAgentNumAgentNeighbors", 0);
 
-  /* "rvo23d.pyx":118
+  /* "rvo2_3d.pyx":118
  *         return self.thisptr.getAgentNeighborDist(agent_no)
  *     def getAgentNumAgentNeighbors(self, size_t agent_no):
  *         return self.thisptr.getAgentNumAgentNeighbors(agent_no)             # <<<<<<<<<<<<<<
@@ -4222,7 +4222,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_14getAgentNumAgentNeighbors(s
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "rvo23d.pyx":117
+  /* "rvo2_3d.pyx":117
  *     def getAgentNeighborDist(self, size_t agent_no):
  *         return self.thisptr.getAgentNeighborDist(agent_no)
  *     def getAgentNumAgentNeighbors(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -4233,7 +4233,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_14getAgentNumAgentNeighbors(s
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentNumAgentNeighbors", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentNumAgentNeighbors", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -4241,7 +4241,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_14getAgentNumAgentNeighbors(s
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":119
+/* "rvo2_3d.pyx":119
  *     def getAgentNumAgentNeighbors(self, size_t agent_no):
  *         return self.thisptr.getAgentNumAgentNeighbors(agent_no)
  *     def getAgentPosition(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -4250,15 +4250,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_14getAgentNumAgentNeighbors(s
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_17getAgentPosition(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_17getAgentPosition(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_17getAgentPosition = {"getAgentPosition", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_17getAgentPosition, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_17getAgentPosition(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_17getAgentPosition = {"getAgentPosition", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_17getAgentPosition, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_17getAgentPosition(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -4320,11 +4320,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentPosition", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentPosition", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_16getAgentPosition(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_16getAgentPosition(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -4334,7 +4334,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_16getAgentPosition(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_16getAgentPosition(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
   RVO::Vector3 __pyx_v_pos;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
@@ -4347,7 +4347,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_16getAgentPosition(struct __p
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("getAgentPosition", 0);
 
-  /* "rvo23d.pyx":120
+  /* "rvo2_3d.pyx":120
  *         return self.thisptr.getAgentNumAgentNeighbors(agent_no)
  *     def getAgentPosition(self, size_t agent_no):
  *         cdef Vector3 pos = self.thisptr.getAgentPosition(agent_no)             # <<<<<<<<<<<<<<
@@ -4356,7 +4356,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_16getAgentPosition(struct __p
 */
   __pyx_v_pos = __pyx_v_self->thisptr->getAgentPosition(__pyx_v_agent_no);
 
-  /* "rvo23d.pyx":121
+  /* "rvo2_3d.pyx":121
  *     def getAgentPosition(self, size_t agent_no):
  *         cdef Vector3 pos = self.thisptr.getAgentPosition(agent_no)
  *         return pos.x(), pos.y(), pos.z()             # <<<<<<<<<<<<<<
@@ -4385,7 +4385,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_16getAgentPosition(struct __p
   __pyx_t_4 = 0;
   goto __pyx_L0;
 
-  /* "rvo23d.pyx":119
+  /* "rvo2_3d.pyx":119
  *     def getAgentNumAgentNeighbors(self, size_t agent_no):
  *         return self.thisptr.getAgentNumAgentNeighbors(agent_no)
  *     def getAgentPosition(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -4399,7 +4399,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_16getAgentPosition(struct __p
   __Pyx_XDECREF(__pyx_t_2);
   __Pyx_XDECREF(__pyx_t_3);
   __Pyx_XDECREF(__pyx_t_4);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentPosition", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentPosition", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -4407,7 +4407,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_16getAgentPosition(struct __p
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":122
+/* "rvo2_3d.pyx":122
  *         cdef Vector3 pos = self.thisptr.getAgentPosition(agent_no)
  *         return pos.x(), pos.y(), pos.z()
  *     def getAgentPrefVelocity(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -4416,15 +4416,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_16getAgentPosition(struct __p
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_19getAgentPrefVelocity(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_19getAgentPrefVelocity(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_19getAgentPrefVelocity = {"getAgentPrefVelocity", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_19getAgentPrefVelocity, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_19getAgentPrefVelocity(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_19getAgentPrefVelocity = {"getAgentPrefVelocity", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_19getAgentPrefVelocity, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_19getAgentPrefVelocity(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -4486,11 +4486,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentPrefVelocity", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentPrefVelocity", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_18getAgentPrefVelocity(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_18getAgentPrefVelocity(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -4500,7 +4500,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_18getAgentPrefVelocity(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_18getAgentPrefVelocity(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
   RVO::Vector3 __pyx_v_velocity;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
@@ -4513,7 +4513,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_18getAgentPrefVelocity(struct
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("getAgentPrefVelocity", 0);
 
-  /* "rvo23d.pyx":123
+  /* "rvo2_3d.pyx":123
  *         return pos.x(), pos.y(), pos.z()
  *     def getAgentPrefVelocity(self, size_t agent_no):
  *         cdef Vector3 velocity = self.thisptr.getAgentPrefVelocity(agent_no)             # <<<<<<<<<<<<<<
@@ -4522,7 +4522,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_18getAgentPrefVelocity(struct
 */
   __pyx_v_velocity = __pyx_v_self->thisptr->getAgentPrefVelocity(__pyx_v_agent_no);
 
-  /* "rvo23d.pyx":124
+  /* "rvo2_3d.pyx":124
  *     def getAgentPrefVelocity(self, size_t agent_no):
  *         cdef Vector3 velocity = self.thisptr.getAgentPrefVelocity(agent_no)
  *         return velocity.x(), velocity.y(), velocity.z()             # <<<<<<<<<<<<<<
@@ -4551,7 +4551,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_18getAgentPrefVelocity(struct
   __pyx_t_4 = 0;
   goto __pyx_L0;
 
-  /* "rvo23d.pyx":122
+  /* "rvo2_3d.pyx":122
  *         cdef Vector3 pos = self.thisptr.getAgentPosition(agent_no)
  *         return pos.x(), pos.y(), pos.z()
  *     def getAgentPrefVelocity(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -4565,7 +4565,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_18getAgentPrefVelocity(struct
   __Pyx_XDECREF(__pyx_t_2);
   __Pyx_XDECREF(__pyx_t_3);
   __Pyx_XDECREF(__pyx_t_4);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentPrefVelocity", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentPrefVelocity", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -4573,7 +4573,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_18getAgentPrefVelocity(struct
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":125
+/* "rvo2_3d.pyx":125
  *         cdef Vector3 velocity = self.thisptr.getAgentPrefVelocity(agent_no)
  *         return velocity.x(), velocity.y(), velocity.z()
  *     def getAgentRadius(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -4582,15 +4582,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_18getAgentPrefVelocity(struct
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_21getAgentRadius(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_21getAgentRadius(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_21getAgentRadius = {"getAgentRadius", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_21getAgentRadius, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_21getAgentRadius(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_21getAgentRadius = {"getAgentRadius", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_21getAgentRadius, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_21getAgentRadius(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -4652,11 +4652,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentRadius", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentRadius", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_20getAgentRadius(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_20getAgentRadius(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -4666,7 +4666,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_20getAgentRadius(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_20getAgentRadius(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -4675,7 +4675,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_20getAgentRadius(struct __pyx
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("getAgentRadius", 0);
 
-  /* "rvo23d.pyx":126
+  /* "rvo2_3d.pyx":126
  *         return velocity.x(), velocity.y(), velocity.z()
  *     def getAgentRadius(self, size_t agent_no):
  *         return self.thisptr.getAgentRadius(agent_no)             # <<<<<<<<<<<<<<
@@ -4689,7 +4689,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_20getAgentRadius(struct __pyx
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "rvo23d.pyx":125
+  /* "rvo2_3d.pyx":125
  *         cdef Vector3 velocity = self.thisptr.getAgentPrefVelocity(agent_no)
  *         return velocity.x(), velocity.y(), velocity.z()
  *     def getAgentRadius(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -4700,7 +4700,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_20getAgentRadius(struct __pyx
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentRadius", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentRadius", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -4708,7 +4708,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_20getAgentRadius(struct __pyx
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":127
+/* "rvo2_3d.pyx":127
  *     def getAgentRadius(self, size_t agent_no):
  *         return self.thisptr.getAgentRadius(agent_no)
  *     def getAgentTimeHorizon(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -4717,15 +4717,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_20getAgentRadius(struct __pyx
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_23getAgentTimeHorizon(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_23getAgentTimeHorizon(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_23getAgentTimeHorizon = {"getAgentTimeHorizon", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_23getAgentTimeHorizon, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_23getAgentTimeHorizon(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_23getAgentTimeHorizon = {"getAgentTimeHorizon", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_23getAgentTimeHorizon, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_23getAgentTimeHorizon(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -4787,11 +4787,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentTimeHorizon", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentTimeHorizon", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_22getAgentTimeHorizon(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_22getAgentTimeHorizon(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -4801,7 +4801,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_22getAgentTimeHorizon(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_22getAgentTimeHorizon(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -4810,7 +4810,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_22getAgentTimeHorizon(struct 
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("getAgentTimeHorizon", 0);
 
-  /* "rvo23d.pyx":128
+  /* "rvo2_3d.pyx":128
  *         return self.thisptr.getAgentRadius(agent_no)
  *     def getAgentTimeHorizon(self, size_t agent_no):
  *         return self.thisptr.getAgentTimeHorizon(agent_no)             # <<<<<<<<<<<<<<
@@ -4824,7 +4824,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_22getAgentTimeHorizon(struct 
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "rvo23d.pyx":127
+  /* "rvo2_3d.pyx":127
  *     def getAgentRadius(self, size_t agent_no):
  *         return self.thisptr.getAgentRadius(agent_no)
  *     def getAgentTimeHorizon(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -4835,7 +4835,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_22getAgentTimeHorizon(struct 
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentTimeHorizon", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentTimeHorizon", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -4843,7 +4843,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_22getAgentTimeHorizon(struct 
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":129
+/* "rvo2_3d.pyx":129
  *     def getAgentTimeHorizon(self, size_t agent_no):
  *         return self.thisptr.getAgentTimeHorizon(agent_no)
  *     def getAgentVelocity(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -4852,15 +4852,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_22getAgentTimeHorizon(struct 
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_25getAgentVelocity(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_25getAgentVelocity(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_25getAgentVelocity = {"getAgentVelocity", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_25getAgentVelocity, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_25getAgentVelocity(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_25getAgentVelocity = {"getAgentVelocity", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_25getAgentVelocity, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_25getAgentVelocity(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -4922,11 +4922,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentVelocity", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentVelocity", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_24getAgentVelocity(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_24getAgentVelocity(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -4936,7 +4936,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_24getAgentVelocity(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_24getAgentVelocity(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no) {
   RVO::Vector3 __pyx_v_velocity;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
@@ -4949,7 +4949,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_24getAgentVelocity(struct __p
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("getAgentVelocity", 0);
 
-  /* "rvo23d.pyx":130
+  /* "rvo2_3d.pyx":130
  *         return self.thisptr.getAgentTimeHorizon(agent_no)
  *     def getAgentVelocity(self, size_t agent_no):
  *         cdef Vector3 velocity = self.thisptr.getAgentVelocity(agent_no)             # <<<<<<<<<<<<<<
@@ -4958,7 +4958,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_24getAgentVelocity(struct __p
 */
   __pyx_v_velocity = __pyx_v_self->thisptr->getAgentVelocity(__pyx_v_agent_no);
 
-  /* "rvo23d.pyx":131
+  /* "rvo2_3d.pyx":131
  *     def getAgentVelocity(self, size_t agent_no):
  *         cdef Vector3 velocity = self.thisptr.getAgentVelocity(agent_no)
  *         return velocity.x(), velocity.y(), velocity.z()             # <<<<<<<<<<<<<<
@@ -4987,7 +4987,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_24getAgentVelocity(struct __p
   __pyx_t_4 = 0;
   goto __pyx_L0;
 
-  /* "rvo23d.pyx":129
+  /* "rvo2_3d.pyx":129
  *     def getAgentTimeHorizon(self, size_t agent_no):
  *         return self.thisptr.getAgentTimeHorizon(agent_no)
  *     def getAgentVelocity(self, size_t agent_no):             # <<<<<<<<<<<<<<
@@ -5001,7 +5001,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_24getAgentVelocity(struct __p
   __Pyx_XDECREF(__pyx_t_2);
   __Pyx_XDECREF(__pyx_t_3);
   __Pyx_XDECREF(__pyx_t_4);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getAgentVelocity", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getAgentVelocity", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -5009,7 +5009,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_24getAgentVelocity(struct __p
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":132
+/* "rvo2_3d.pyx":132
  *         cdef Vector3 velocity = self.thisptr.getAgentVelocity(agent_no)
  *         return velocity.x(), velocity.y(), velocity.z()
  *     def getGlobalTime(self):             # <<<<<<<<<<<<<<
@@ -5018,15 +5018,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_24getAgentVelocity(struct __p
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_27getGlobalTime(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_27getGlobalTime(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_27getGlobalTime = {"getGlobalTime", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_27getGlobalTime, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_27getGlobalTime(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_27getGlobalTime = {"getGlobalTime", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_27getGlobalTime, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_27getGlobalTime(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -5052,14 +5052,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   const Py_ssize_t __pyx_kwds_len = unlikely(__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
   if (unlikely(__pyx_kwds_len < 0)) return NULL;
   if (unlikely(__pyx_kwds_len > 0)) {__Pyx_RejectKeywords("getGlobalTime", __pyx_kwds); return NULL;}
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_26getGlobalTime(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self));
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_26getGlobalTime(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_26getGlobalTime(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_26getGlobalTime(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -5068,7 +5068,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_26getGlobalTime(struct __pyx_
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("getGlobalTime", 0);
 
-  /* "rvo23d.pyx":133
+  /* "rvo2_3d.pyx":133
  *         return velocity.x(), velocity.y(), velocity.z()
  *     def getGlobalTime(self):
  *         return self.thisptr.getGlobalTime()             # <<<<<<<<<<<<<<
@@ -5082,7 +5082,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_26getGlobalTime(struct __pyx_
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "rvo23d.pyx":132
+  /* "rvo2_3d.pyx":132
  *         cdef Vector3 velocity = self.thisptr.getAgentVelocity(agent_no)
  *         return velocity.x(), velocity.y(), velocity.z()
  *     def getGlobalTime(self):             # <<<<<<<<<<<<<<
@@ -5093,7 +5093,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_26getGlobalTime(struct __pyx_
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getGlobalTime", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getGlobalTime", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -5101,7 +5101,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_26getGlobalTime(struct __pyx_
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":134
+/* "rvo2_3d.pyx":134
  *     def getGlobalTime(self):
  *         return self.thisptr.getGlobalTime()
  *     def getNumAgents(self):             # <<<<<<<<<<<<<<
@@ -5110,15 +5110,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_26getGlobalTime(struct __pyx_
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_29getNumAgents(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_29getNumAgents(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_29getNumAgents = {"getNumAgents", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_29getNumAgents, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_29getNumAgents(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_29getNumAgents = {"getNumAgents", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_29getNumAgents, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_29getNumAgents(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -5144,14 +5144,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   const Py_ssize_t __pyx_kwds_len = unlikely(__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
   if (unlikely(__pyx_kwds_len < 0)) return NULL;
   if (unlikely(__pyx_kwds_len > 0)) {__Pyx_RejectKeywords("getNumAgents", __pyx_kwds); return NULL;}
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_28getNumAgents(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self));
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_28getNumAgents(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_28getNumAgents(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_28getNumAgents(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -5160,7 +5160,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_28getNumAgents(struct __pyx_o
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("getNumAgents", 0);
 
-  /* "rvo23d.pyx":135
+  /* "rvo2_3d.pyx":135
  *         return self.thisptr.getGlobalTime()
  *     def getNumAgents(self):
  *         return self.thisptr.getNumAgents()             # <<<<<<<<<<<<<<
@@ -5174,7 +5174,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_28getNumAgents(struct __pyx_o
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "rvo23d.pyx":134
+  /* "rvo2_3d.pyx":134
  *     def getGlobalTime(self):
  *         return self.thisptr.getGlobalTime()
  *     def getNumAgents(self):             # <<<<<<<<<<<<<<
@@ -5185,7 +5185,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_28getNumAgents(struct __pyx_o
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getNumAgents", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getNumAgents", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -5193,7 +5193,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_28getNumAgents(struct __pyx_o
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":136
+/* "rvo2_3d.pyx":136
  *     def getNumAgents(self):
  *         return self.thisptr.getNumAgents()
  *     def getTimeStep(self):             # <<<<<<<<<<<<<<
@@ -5202,15 +5202,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_28getNumAgents(struct __pyx_o
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_31getTimeStep(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_31getTimeStep(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_31getTimeStep = {"getTimeStep", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_31getTimeStep, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_31getTimeStep(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_31getTimeStep = {"getTimeStep", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_31getTimeStep, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_31getTimeStep(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -5236,14 +5236,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   const Py_ssize_t __pyx_kwds_len = unlikely(__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
   if (unlikely(__pyx_kwds_len < 0)) return NULL;
   if (unlikely(__pyx_kwds_len > 0)) {__Pyx_RejectKeywords("getTimeStep", __pyx_kwds); return NULL;}
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_30getTimeStep(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self));
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_30getTimeStep(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_30getTimeStep(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_30getTimeStep(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   PyObject *__pyx_t_1 = NULL;
@@ -5252,7 +5252,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_30getTimeStep(struct __pyx_ob
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("getTimeStep", 0);
 
-  /* "rvo23d.pyx":137
+  /* "rvo2_3d.pyx":137
  *         return self.thisptr.getNumAgents()
  *     def getTimeStep(self):
  *         return self.thisptr.getTimeStep()             # <<<<<<<<<<<<<<
@@ -5266,7 +5266,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_30getTimeStep(struct __pyx_ob
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "rvo23d.pyx":136
+  /* "rvo2_3d.pyx":136
  *     def getNumAgents(self):
  *         return self.thisptr.getNumAgents()
  *     def getTimeStep(self):             # <<<<<<<<<<<<<<
@@ -5277,7 +5277,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_30getTimeStep(struct __pyx_ob
   /* function exit code */
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.getTimeStep", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.getTimeStep", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -5285,7 +5285,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_30getTimeStep(struct __pyx_ob
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":139
+/* "rvo2_3d.pyx":139
  *         return self.thisptr.getTimeStep()
  * 
  *     def setAgentDefaults(self, float neighbor_dist, size_t max_neighbors, float time_horizon,             # <<<<<<<<<<<<<<
@@ -5294,15 +5294,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_30getTimeStep(struct __pyx_ob
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_33setAgentDefaults(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_33setAgentDefaults(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_33setAgentDefaults = {"setAgentDefaults", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_33setAgentDefaults, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_33setAgentDefaults(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_33setAgentDefaults = {"setAgentDefaults", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_33setAgentDefaults, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_33setAgentDefaults(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -5370,7 +5370,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
       if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "setAgentDefaults", 0) < (0)) __PYX_ERR(0, 139, __pyx_L3_error)
 
-      /* "rvo23d.pyx":141
+      /* "rvo2_3d.pyx":141
  *     def setAgentDefaults(self, float neighbor_dist, size_t max_neighbors, float time_horizon,
  *                          float radius, float max_speed,
  *                          tuple velocity=(0, 0)):             # <<<<<<<<<<<<<<
@@ -5419,14 +5419,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.setAgentDefaults", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.setAgentDefaults", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
   if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_velocity), (&PyTuple_Type), 1, "velocity", 1))) __PYX_ERR(0, 141, __pyx_L1_error)
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_32setAgentDefaults(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_neighbor_dist, __pyx_v_max_neighbors, __pyx_v_time_horizon, __pyx_v_radius, __pyx_v_max_speed, __pyx_v_velocity);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_32setAgentDefaults(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_neighbor_dist, __pyx_v_max_neighbors, __pyx_v_time_horizon, __pyx_v_radius, __pyx_v_max_speed, __pyx_v_velocity);
 
-  /* "rvo23d.pyx":139
+  /* "rvo2_3d.pyx":139
  *         return self.thisptr.getTimeStep()
  * 
  *     def setAgentDefaults(self, float neighbor_dist, size_t max_neighbors, float time_horizon,             # <<<<<<<<<<<<<<
@@ -5451,7 +5451,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_32setAgentDefaults(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, float __pyx_v_neighbor_dist, size_t __pyx_v_max_neighbors, float __pyx_v_time_horizon, float __pyx_v_radius, float __pyx_v_max_speed, PyObject *__pyx_v_velocity) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_32setAgentDefaults(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, float __pyx_v_neighbor_dist, size_t __pyx_v_max_neighbors, float __pyx_v_time_horizon, float __pyx_v_radius, float __pyx_v_max_speed, PyObject *__pyx_v_velocity) {
   RVO::Vector3 __pyx_v_c_velocity;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
@@ -5465,7 +5465,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_32setAgentDefaults(struct __p
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("setAgentDefaults", 0);
 
-  /* "rvo23d.pyx":142
+  /* "rvo2_3d.pyx":142
  *                          float radius, float max_speed,
  *                          tuple velocity=(0, 0)):
  *         cdef Vector3 c_velocity = Vector3(velocity[0], velocity[1], velocity[2])             # <<<<<<<<<<<<<<
@@ -5504,7 +5504,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_32setAgentDefaults(struct __p
   }
   __pyx_v_c_velocity = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_5);
 
-  /* "rvo23d.pyx":143
+  /* "rvo2_3d.pyx":143
  *                          tuple velocity=(0, 0)):
  *         cdef Vector3 c_velocity = Vector3(velocity[0], velocity[1], velocity[2])
  *         self.thisptr.setAgentDefaults(neighbor_dist, max_neighbors, time_horizon,             # <<<<<<<<<<<<<<
@@ -5513,7 +5513,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_32setAgentDefaults(struct __p
 */
   __pyx_v_self->thisptr->setAgentDefaults(__pyx_v_neighbor_dist, __pyx_v_max_neighbors, __pyx_v_time_horizon, __pyx_v_radius, __pyx_v_max_speed, __pyx_v_c_velocity);
 
-  /* "rvo23d.pyx":139
+  /* "rvo2_3d.pyx":139
  *         return self.thisptr.getTimeStep()
  * 
  *     def setAgentDefaults(self, float neighbor_dist, size_t max_neighbors, float time_horizon,             # <<<<<<<<<<<<<<
@@ -5526,7 +5526,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_32setAgentDefaults(struct __p
   goto __pyx_L0;
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.setAgentDefaults", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.setAgentDefaults", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -5534,7 +5534,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_32setAgentDefaults(struct __p
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":146
+/* "rvo2_3d.pyx":146
  *                                       radius, max_speed, c_velocity)
  * 
  *     def setAgentMaxNeighbors(self, size_t agent_no, size_t max_neighbors):             # <<<<<<<<<<<<<<
@@ -5543,15 +5543,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_32setAgentDefaults(struct __p
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_35setAgentMaxNeighbors(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_35setAgentMaxNeighbors(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_35setAgentMaxNeighbors = {"setAgentMaxNeighbors", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_35setAgentMaxNeighbors, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_35setAgentMaxNeighbors(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_35setAgentMaxNeighbors = {"setAgentMaxNeighbors", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_35setAgentMaxNeighbors, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_35setAgentMaxNeighbors(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -5621,11 +5621,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.setAgentMaxNeighbors", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.setAgentMaxNeighbors", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_34setAgentMaxNeighbors(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_max_neighbors);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_34setAgentMaxNeighbors(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_max_neighbors);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -5635,12 +5635,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_34setAgentMaxNeighbors(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, size_t __pyx_v_max_neighbors) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_34setAgentMaxNeighbors(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, size_t __pyx_v_max_neighbors) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("setAgentMaxNeighbors", 0);
 
-  /* "rvo23d.pyx":147
+  /* "rvo2_3d.pyx":147
  * 
  *     def setAgentMaxNeighbors(self, size_t agent_no, size_t max_neighbors):
  *         self.thisptr.setAgentMaxNeighbors(agent_no, max_neighbors)             # <<<<<<<<<<<<<<
@@ -5649,7 +5649,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_34setAgentMaxNeighbors(struct
 */
   __pyx_v_self->thisptr->setAgentMaxNeighbors(__pyx_v_agent_no, __pyx_v_max_neighbors);
 
-  /* "rvo23d.pyx":146
+  /* "rvo2_3d.pyx":146
  *                                       radius, max_speed, c_velocity)
  * 
  *     def setAgentMaxNeighbors(self, size_t agent_no, size_t max_neighbors):             # <<<<<<<<<<<<<<
@@ -5664,7 +5664,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_34setAgentMaxNeighbors(struct
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":148
+/* "rvo2_3d.pyx":148
  *     def setAgentMaxNeighbors(self, size_t agent_no, size_t max_neighbors):
  *         self.thisptr.setAgentMaxNeighbors(agent_no, max_neighbors)
  *     def setAgentMaxSpeed(self, size_t agent_no, float max_speed):             # <<<<<<<<<<<<<<
@@ -5673,15 +5673,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_34setAgentMaxNeighbors(struct
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_37setAgentMaxSpeed(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_37setAgentMaxSpeed(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_37setAgentMaxSpeed = {"setAgentMaxSpeed", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_37setAgentMaxSpeed, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_37setAgentMaxSpeed(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_37setAgentMaxSpeed = {"setAgentMaxSpeed", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_37setAgentMaxSpeed, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_37setAgentMaxSpeed(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -5751,11 +5751,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.setAgentMaxSpeed", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.setAgentMaxSpeed", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_36setAgentMaxSpeed(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_max_speed);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_36setAgentMaxSpeed(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_max_speed);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -5765,12 +5765,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_36setAgentMaxSpeed(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_max_speed) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_36setAgentMaxSpeed(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_max_speed) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("setAgentMaxSpeed", 0);
 
-  /* "rvo23d.pyx":149
+  /* "rvo2_3d.pyx":149
  *         self.thisptr.setAgentMaxNeighbors(agent_no, max_neighbors)
  *     def setAgentMaxSpeed(self, size_t agent_no, float max_speed):
  *         self.thisptr.setAgentMaxSpeed(agent_no, max_speed)             # <<<<<<<<<<<<<<
@@ -5779,7 +5779,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_36setAgentMaxSpeed(struct __p
 */
   __pyx_v_self->thisptr->setAgentMaxSpeed(__pyx_v_agent_no, __pyx_v_max_speed);
 
-  /* "rvo23d.pyx":148
+  /* "rvo2_3d.pyx":148
  *     def setAgentMaxNeighbors(self, size_t agent_no, size_t max_neighbors):
  *         self.thisptr.setAgentMaxNeighbors(agent_no, max_neighbors)
  *     def setAgentMaxSpeed(self, size_t agent_no, float max_speed):             # <<<<<<<<<<<<<<
@@ -5794,7 +5794,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_36setAgentMaxSpeed(struct __p
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":150
+/* "rvo2_3d.pyx":150
  *     def setAgentMaxSpeed(self, size_t agent_no, float max_speed):
  *         self.thisptr.setAgentMaxSpeed(agent_no, max_speed)
  *     def setAgentNeighborDist(self, size_t agent_no, float neighbor_dist):             # <<<<<<<<<<<<<<
@@ -5803,15 +5803,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_36setAgentMaxSpeed(struct __p
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_39setAgentNeighborDist(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_39setAgentNeighborDist(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_39setAgentNeighborDist = {"setAgentNeighborDist", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_39setAgentNeighborDist, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_39setAgentNeighborDist(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_39setAgentNeighborDist = {"setAgentNeighborDist", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_39setAgentNeighborDist, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_39setAgentNeighborDist(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -5881,11 +5881,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.setAgentNeighborDist", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.setAgentNeighborDist", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_38setAgentNeighborDist(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_neighbor_dist);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_38setAgentNeighborDist(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_neighbor_dist);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -5895,12 +5895,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_38setAgentNeighborDist(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_neighbor_dist) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_38setAgentNeighborDist(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_neighbor_dist) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("setAgentNeighborDist", 0);
 
-  /* "rvo23d.pyx":151
+  /* "rvo2_3d.pyx":151
  *         self.thisptr.setAgentMaxSpeed(agent_no, max_speed)
  *     def setAgentNeighborDist(self, size_t agent_no, float neighbor_dist):
  *         self.thisptr.setAgentNeighborDist(agent_no, neighbor_dist)             # <<<<<<<<<<<<<<
@@ -5909,7 +5909,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_38setAgentNeighborDist(struct
 */
   __pyx_v_self->thisptr->setAgentNeighborDist(__pyx_v_agent_no, __pyx_v_neighbor_dist);
 
-  /* "rvo23d.pyx":150
+  /* "rvo2_3d.pyx":150
  *     def setAgentMaxSpeed(self, size_t agent_no, float max_speed):
  *         self.thisptr.setAgentMaxSpeed(agent_no, max_speed)
  *     def setAgentNeighborDist(self, size_t agent_no, float neighbor_dist):             # <<<<<<<<<<<<<<
@@ -5924,7 +5924,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_38setAgentNeighborDist(struct
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":152
+/* "rvo2_3d.pyx":152
  *     def setAgentNeighborDist(self, size_t agent_no, float neighbor_dist):
  *         self.thisptr.setAgentNeighborDist(agent_no, neighbor_dist)
  *     def setAgentNeighborDist(self, size_t agent_no, float neighbor_dist):             # <<<<<<<<<<<<<<
@@ -5933,15 +5933,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_38setAgentNeighborDist(struct
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_41setAgentNeighborDist(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_41setAgentNeighborDist(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_41setAgentNeighborDist = {"setAgentNeighborDist", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_41setAgentNeighborDist, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_41setAgentNeighborDist(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_41setAgentNeighborDist = {"setAgentNeighborDist", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_41setAgentNeighborDist, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_41setAgentNeighborDist(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -6011,11 +6011,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.setAgentNeighborDist", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.setAgentNeighborDist", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_40setAgentNeighborDist(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_neighbor_dist);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_40setAgentNeighborDist(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_neighbor_dist);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -6025,12 +6025,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_40setAgentNeighborDist(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_neighbor_dist) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_40setAgentNeighborDist(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_neighbor_dist) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("setAgentNeighborDist", 0);
 
-  /* "rvo23d.pyx":153
+  /* "rvo2_3d.pyx":153
  *         self.thisptr.setAgentNeighborDist(agent_no, neighbor_dist)
  *     def setAgentNeighborDist(self, size_t agent_no, float neighbor_dist):
  *         self.thisptr.setAgentNeighborDist(agent_no, neighbor_dist)             # <<<<<<<<<<<<<<
@@ -6039,7 +6039,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_40setAgentNeighborDist(struct
 */
   __pyx_v_self->thisptr->setAgentNeighborDist(__pyx_v_agent_no, __pyx_v_neighbor_dist);
 
-  /* "rvo23d.pyx":152
+  /* "rvo2_3d.pyx":152
  *     def setAgentNeighborDist(self, size_t agent_no, float neighbor_dist):
  *         self.thisptr.setAgentNeighborDist(agent_no, neighbor_dist)
  *     def setAgentNeighborDist(self, size_t agent_no, float neighbor_dist):             # <<<<<<<<<<<<<<
@@ -6054,7 +6054,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_40setAgentNeighborDist(struct
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":154
+/* "rvo2_3d.pyx":154
  *     def setAgentNeighborDist(self, size_t agent_no, float neighbor_dist):
  *         self.thisptr.setAgentNeighborDist(agent_no, neighbor_dist)
  *     def setAgentPosition(self, size_t agent_no, tuple position):             # <<<<<<<<<<<<<<
@@ -6063,15 +6063,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_40setAgentNeighborDist(struct
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_43setAgentPosition(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_43setAgentPosition(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_43setAgentPosition = {"setAgentPosition", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_43setAgentPosition, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_43setAgentPosition(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_43setAgentPosition = {"setAgentPosition", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_43setAgentPosition, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_43setAgentPosition(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -6141,12 +6141,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.setAgentPosition", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.setAgentPosition", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
   if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_position), (&PyTuple_Type), 1, "position", 1))) __PYX_ERR(0, 154, __pyx_L1_error)
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_42setAgentPosition(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_position);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_42setAgentPosition(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_position);
 
   /* function exit code */
   goto __pyx_L0;
@@ -6165,7 +6165,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_42setAgentPosition(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, PyObject *__pyx_v_position) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_42setAgentPosition(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, PyObject *__pyx_v_position) {
   RVO::Vector3 __pyx_v_c_pos;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
@@ -6179,7 +6179,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_42setAgentPosition(struct __p
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("setAgentPosition", 0);
 
-  /* "rvo23d.pyx":155
+  /* "rvo2_3d.pyx":155
  *         self.thisptr.setAgentNeighborDist(agent_no, neighbor_dist)
  *     def setAgentPosition(self, size_t agent_no, tuple position):
  *         cdef Vector3 c_pos = Vector3(position[0], position[1], position[2])             # <<<<<<<<<<<<<<
@@ -6218,7 +6218,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_42setAgentPosition(struct __p
   }
   __pyx_v_c_pos = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_5);
 
-  /* "rvo23d.pyx":156
+  /* "rvo2_3d.pyx":156
  *     def setAgentPosition(self, size_t agent_no, tuple position):
  *         cdef Vector3 c_pos = Vector3(position[0], position[1], position[2])
  *         self.thisptr.setAgentPosition(agent_no, c_pos)             # <<<<<<<<<<<<<<
@@ -6227,7 +6227,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_42setAgentPosition(struct __p
 */
   __pyx_v_self->thisptr->setAgentPosition(__pyx_v_agent_no, __pyx_v_c_pos);
 
-  /* "rvo23d.pyx":154
+  /* "rvo2_3d.pyx":154
  *     def setAgentNeighborDist(self, size_t agent_no, float neighbor_dist):
  *         self.thisptr.setAgentNeighborDist(agent_no, neighbor_dist)
  *     def setAgentPosition(self, size_t agent_no, tuple position):             # <<<<<<<<<<<<<<
@@ -6240,7 +6240,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_42setAgentPosition(struct __p
   goto __pyx_L0;
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.setAgentPosition", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.setAgentPosition", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -6248,7 +6248,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_42setAgentPosition(struct __p
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":157
+/* "rvo2_3d.pyx":157
  *         cdef Vector3 c_pos = Vector3(position[0], position[1], position[2])
  *         self.thisptr.setAgentPosition(agent_no, c_pos)
  *     def setAgentPrefVelocity(self, size_t agent_no, tuple velocity):             # <<<<<<<<<<<<<<
@@ -6257,15 +6257,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_42setAgentPosition(struct __p
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_45setAgentPrefVelocity(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_45setAgentPrefVelocity(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_45setAgentPrefVelocity = {"setAgentPrefVelocity", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_45setAgentPrefVelocity, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_45setAgentPrefVelocity(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_45setAgentPrefVelocity = {"setAgentPrefVelocity", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_45setAgentPrefVelocity, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_45setAgentPrefVelocity(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -6335,12 +6335,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.setAgentPrefVelocity", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.setAgentPrefVelocity", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
   if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_velocity), (&PyTuple_Type), 1, "velocity", 1))) __PYX_ERR(0, 157, __pyx_L1_error)
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_44setAgentPrefVelocity(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_velocity);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_44setAgentPrefVelocity(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_velocity);
 
   /* function exit code */
   goto __pyx_L0;
@@ -6359,7 +6359,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_44setAgentPrefVelocity(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, PyObject *__pyx_v_velocity) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_44setAgentPrefVelocity(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, PyObject *__pyx_v_velocity) {
   RVO::Vector3 __pyx_v_c_velocity;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
@@ -6373,7 +6373,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_44setAgentPrefVelocity(struct
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("setAgentPrefVelocity", 0);
 
-  /* "rvo23d.pyx":158
+  /* "rvo2_3d.pyx":158
  *         self.thisptr.setAgentPosition(agent_no, c_pos)
  *     def setAgentPrefVelocity(self, size_t agent_no, tuple velocity):
  *         cdef Vector3 c_velocity = Vector3(velocity[0], velocity[1], velocity[2])             # <<<<<<<<<<<<<<
@@ -6412,7 +6412,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_44setAgentPrefVelocity(struct
   }
   __pyx_v_c_velocity = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_5);
 
-  /* "rvo23d.pyx":159
+  /* "rvo2_3d.pyx":159
  *     def setAgentPrefVelocity(self, size_t agent_no, tuple velocity):
  *         cdef Vector3 c_velocity = Vector3(velocity[0], velocity[1], velocity[2])
  *         self.thisptr.setAgentPrefVelocity(agent_no, c_velocity)             # <<<<<<<<<<<<<<
@@ -6421,7 +6421,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_44setAgentPrefVelocity(struct
 */
   __pyx_v_self->thisptr->setAgentPrefVelocity(__pyx_v_agent_no, __pyx_v_c_velocity);
 
-  /* "rvo23d.pyx":157
+  /* "rvo2_3d.pyx":157
  *         cdef Vector3 c_pos = Vector3(position[0], position[1], position[2])
  *         self.thisptr.setAgentPosition(agent_no, c_pos)
  *     def setAgentPrefVelocity(self, size_t agent_no, tuple velocity):             # <<<<<<<<<<<<<<
@@ -6434,7 +6434,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_44setAgentPrefVelocity(struct
   goto __pyx_L0;
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.setAgentPrefVelocity", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.setAgentPrefVelocity", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -6442,7 +6442,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_44setAgentPrefVelocity(struct
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":160
+/* "rvo2_3d.pyx":160
  *         cdef Vector3 c_velocity = Vector3(velocity[0], velocity[1], velocity[2])
  *         self.thisptr.setAgentPrefVelocity(agent_no, c_velocity)
  *     def setAgentRadius(self, size_t agent_no, float radius):             # <<<<<<<<<<<<<<
@@ -6451,15 +6451,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_44setAgentPrefVelocity(struct
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_47setAgentRadius(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_47setAgentRadius(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_47setAgentRadius = {"setAgentRadius", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_47setAgentRadius, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_47setAgentRadius(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_47setAgentRadius = {"setAgentRadius", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_47setAgentRadius, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_47setAgentRadius(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -6529,11 +6529,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.setAgentRadius", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.setAgentRadius", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_46setAgentRadius(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_radius);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_46setAgentRadius(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_radius);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -6543,12 +6543,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_46setAgentRadius(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_radius) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_46setAgentRadius(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_radius) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("setAgentRadius", 0);
 
-  /* "rvo23d.pyx":161
+  /* "rvo2_3d.pyx":161
  *         self.thisptr.setAgentPrefVelocity(agent_no, c_velocity)
  *     def setAgentRadius(self, size_t agent_no, float radius):
  *         self.thisptr.setAgentRadius(agent_no, radius)             # <<<<<<<<<<<<<<
@@ -6557,7 +6557,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_46setAgentRadius(struct __pyx
 */
   __pyx_v_self->thisptr->setAgentRadius(__pyx_v_agent_no, __pyx_v_radius);
 
-  /* "rvo23d.pyx":160
+  /* "rvo2_3d.pyx":160
  *         cdef Vector3 c_velocity = Vector3(velocity[0], velocity[1], velocity[2])
  *         self.thisptr.setAgentPrefVelocity(agent_no, c_velocity)
  *     def setAgentRadius(self, size_t agent_no, float radius):             # <<<<<<<<<<<<<<
@@ -6572,7 +6572,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_46setAgentRadius(struct __pyx
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":162
+/* "rvo2_3d.pyx":162
  *     def setAgentRadius(self, size_t agent_no, float radius):
  *         self.thisptr.setAgentRadius(agent_no, radius)
  *     def setAgentTimeHorizon(self, size_t agent_no, float time_horizon):             # <<<<<<<<<<<<<<
@@ -6581,15 +6581,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_46setAgentRadius(struct __pyx
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_49setAgentTimeHorizon(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_49setAgentTimeHorizon(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_49setAgentTimeHorizon = {"setAgentTimeHorizon", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_49setAgentTimeHorizon, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_49setAgentTimeHorizon(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_49setAgentTimeHorizon = {"setAgentTimeHorizon", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_49setAgentTimeHorizon, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_49setAgentTimeHorizon(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -6659,11 +6659,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.setAgentTimeHorizon", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.setAgentTimeHorizon", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_48setAgentTimeHorizon(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_time_horizon);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_48setAgentTimeHorizon(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_time_horizon);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -6673,12 +6673,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_48setAgentTimeHorizon(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_time_horizon) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_48setAgentTimeHorizon(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, float __pyx_v_time_horizon) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("setAgentTimeHorizon", 0);
 
-  /* "rvo23d.pyx":163
+  /* "rvo2_3d.pyx":163
  *         self.thisptr.setAgentRadius(agent_no, radius)
  *     def setAgentTimeHorizon(self, size_t agent_no, float time_horizon):
  *         self.thisptr.setAgentTimeHorizon(agent_no, time_horizon)             # <<<<<<<<<<<<<<
@@ -6687,7 +6687,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_48setAgentTimeHorizon(struct 
 */
   __pyx_v_self->thisptr->setAgentTimeHorizon(__pyx_v_agent_no, __pyx_v_time_horizon);
 
-  /* "rvo23d.pyx":162
+  /* "rvo2_3d.pyx":162
  *     def setAgentRadius(self, size_t agent_no, float radius):
  *         self.thisptr.setAgentRadius(agent_no, radius)
  *     def setAgentTimeHorizon(self, size_t agent_no, float time_horizon):             # <<<<<<<<<<<<<<
@@ -6702,7 +6702,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_48setAgentTimeHorizon(struct 
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":164
+/* "rvo2_3d.pyx":164
  *     def setAgentTimeHorizon(self, size_t agent_no, float time_horizon):
  *         self.thisptr.setAgentTimeHorizon(agent_no, time_horizon)
  *     def setAgentVelocity(self, size_t agent_no, tuple velocity):             # <<<<<<<<<<<<<<
@@ -6711,15 +6711,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_48setAgentTimeHorizon(struct 
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_51setAgentVelocity(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_51setAgentVelocity(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_51setAgentVelocity = {"setAgentVelocity", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_51setAgentVelocity, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_51setAgentVelocity(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_51setAgentVelocity = {"setAgentVelocity", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_51setAgentVelocity, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_51setAgentVelocity(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -6789,12 +6789,12 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.setAgentVelocity", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.setAgentVelocity", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
   if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_velocity), (&PyTuple_Type), 1, "velocity", 1))) __PYX_ERR(0, 164, __pyx_L1_error)
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_50setAgentVelocity(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_velocity);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_50setAgentVelocity(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_agent_no, __pyx_v_velocity);
 
   /* function exit code */
   goto __pyx_L0;
@@ -6813,7 +6813,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_50setAgentVelocity(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, PyObject *__pyx_v_velocity) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_50setAgentVelocity(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, size_t __pyx_v_agent_no, PyObject *__pyx_v_velocity) {
   RVO::Vector3 __pyx_v_c_velocity;
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
@@ -6827,7 +6827,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_50setAgentVelocity(struct __p
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("setAgentVelocity", 0);
 
-  /* "rvo23d.pyx":165
+  /* "rvo2_3d.pyx":165
  *         self.thisptr.setAgentTimeHorizon(agent_no, time_horizon)
  *     def setAgentVelocity(self, size_t agent_no, tuple velocity):
  *         cdef Vector3 c_velocity = Vector3(velocity[0], velocity[1], velocity[2])             # <<<<<<<<<<<<<<
@@ -6866,7 +6866,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_50setAgentVelocity(struct __p
   }
   __pyx_v_c_velocity = __PYX_STD_MOVE_IF_SUPPORTED(__pyx_t_5);
 
-  /* "rvo23d.pyx":166
+  /* "rvo2_3d.pyx":166
  *     def setAgentVelocity(self, size_t agent_no, tuple velocity):
  *         cdef Vector3 c_velocity = Vector3(velocity[0], velocity[1], velocity[2])
  *         self.thisptr.setAgentVelocity(agent_no, c_velocity)             # <<<<<<<<<<<<<<
@@ -6875,7 +6875,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_50setAgentVelocity(struct __p
 */
   __pyx_v_self->thisptr->setAgentVelocity(__pyx_v_agent_no, __pyx_v_c_velocity);
 
-  /* "rvo23d.pyx":164
+  /* "rvo2_3d.pyx":164
  *     def setAgentTimeHorizon(self, size_t agent_no, float time_horizon):
  *         self.thisptr.setAgentTimeHorizon(agent_no, time_horizon)
  *     def setAgentVelocity(self, size_t agent_no, tuple velocity):             # <<<<<<<<<<<<<<
@@ -6888,7 +6888,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_50setAgentVelocity(struct __p
   goto __pyx_L0;
   __pyx_L1_error:;
   __Pyx_XDECREF(__pyx_t_1);
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.setAgentVelocity", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.setAgentVelocity", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __pyx_L0:;
   __Pyx_XGIVEREF(__pyx_r);
@@ -6896,7 +6896,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_50setAgentVelocity(struct __p
   return __pyx_r;
 }
 
-/* "rvo23d.pyx":167
+/* "rvo2_3d.pyx":167
  *         cdef Vector3 c_velocity = Vector3(velocity[0], velocity[1], velocity[2])
  *         self.thisptr.setAgentVelocity(agent_no, c_velocity)
  *     def setTimeStep(self, float time_step):             # <<<<<<<<<<<<<<
@@ -6904,15 +6904,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_50setAgentVelocity(struct __p
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_53setTimeStep(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_53setTimeStep(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_53setTimeStep = {"setTimeStep", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_53setTimeStep, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_53setTimeStep(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_53setTimeStep = {"setTimeStep", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_53setTimeStep, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_53setTimeStep(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -6974,11 +6974,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.setTimeStep", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.setTimeStep", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_52setTimeStep(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v_time_step);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_52setTimeStep(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v_time_step);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -6988,19 +6988,19 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_52setTimeStep(struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, float __pyx_v_time_step) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_52setTimeStep(struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, float __pyx_v_time_step) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("setTimeStep", 0);
 
-  /* "rvo23d.pyx":168
+  /* "rvo2_3d.pyx":168
  *         self.thisptr.setAgentVelocity(agent_no, c_velocity)
  *     def setTimeStep(self, float time_step):
  *         self.thisptr.setTimeStep(time_step)             # <<<<<<<<<<<<<<
 */
   __pyx_v_self->thisptr->setTimeStep(__pyx_v_time_step);
 
-  /* "rvo23d.pyx":167
+  /* "rvo2_3d.pyx":167
  *         cdef Vector3 c_velocity = Vector3(velocity[0], velocity[1], velocity[2])
  *         self.thisptr.setAgentVelocity(agent_no, c_velocity)
  *     def setTimeStep(self, float time_step):             # <<<<<<<<<<<<<<
@@ -7021,15 +7021,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_52setTimeStep(struct __pyx_ob
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_55__reduce_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_55__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_55__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_55__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_55__reduce_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_55__reduce_cython__ = {"__reduce_cython__", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_55__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_55__reduce_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -7055,14 +7055,14 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   const Py_ssize_t __pyx_kwds_len = unlikely(__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
   if (unlikely(__pyx_kwds_len < 0)) return NULL;
   if (unlikely(__pyx_kwds_len > 0)) {__Pyx_RejectKeywords("__reduce_cython__", __pyx_kwds); return NULL;}
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_54__reduce_cython__(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self));
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_54__reduce_cython__(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self));
 
   /* function exit code */
   __Pyx_RefNannyFinishContext();
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_54__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_54__reduce_cython__(CYTHON_UNUSED struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -7087,7 +7087,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_54__reduce_cython__(CYTHON_UN
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.__reduce_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
@@ -7102,15 +7102,15 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_54__reduce_cython__(CYTHON_UN
 */
 
 /* Python wrapper */
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_57__setstate_cython__(PyObject *__pyx_v_self, 
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_57__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
 PyObject *__pyx_args, PyObject *__pyx_kwds
 #endif
 ); /*proto*/
-static PyMethodDef __pyx_mdef_6rvo23d_14PyRVOSimulator_57__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_57__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
-static PyObject *__pyx_pw_6rvo23d_14PyRVOSimulator_57__setstate_cython__(PyObject *__pyx_v_self, 
+static PyMethodDef __pyx_mdef_6rvo2_3d_14PyRVOSimulator_57__setstate_cython__ = {"__setstate_cython__", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_57__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0};
+static PyObject *__pyx_pw_6rvo2_3d_14PyRVOSimulator_57__setstate_cython__(PyObject *__pyx_v_self, 
 #if CYTHON_METH_FASTCALL
 PyObject *const *__pyx_args, Py_ssize_t __pyx_nargs, PyObject *__pyx_kwds
 #else
@@ -7172,11 +7172,11 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
     Py_XDECREF(values[__pyx_temp]);
   }
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  __pyx_r = __pyx_pf_6rvo23d_14PyRVOSimulator_56__setstate_cython__(((struct __pyx_obj_6rvo23d_PyRVOSimulator *)__pyx_v_self), __pyx_v___pyx_state);
+  __pyx_r = __pyx_pf_6rvo2_3d_14PyRVOSimulator_56__setstate_cython__(((struct __pyx_obj_6rvo2_3d_PyRVOSimulator *)__pyx_v_self), __pyx_v___pyx_state);
 
   /* function exit code */
   for (Py_ssize_t __pyx_temp=0; __pyx_temp < (Py_ssize_t)(sizeof(values)/sizeof(values[0])); ++__pyx_temp) {
@@ -7186,7 +7186,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   return __pyx_r;
 }
 
-static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_56__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_6rvo23d_PyRVOSimulator *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
+static PyObject *__pyx_pf_6rvo2_3d_14PyRVOSimulator_56__setstate_cython__(CYTHON_UNUSED struct __pyx_obj_6rvo2_3d_PyRVOSimulator *__pyx_v_self, CYTHON_UNUSED PyObject *__pyx_v___pyx_state) {
   PyObject *__pyx_r = NULL;
   __Pyx_RefNannyDeclarations
   int __pyx_lineno = 0;
@@ -7211,7 +7211,7 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_56__setstate_cython__(CYTHON_
 
   /* function exit code */
   __pyx_L1_error:;
-  __Pyx_AddTraceback("rvo23d.PyRVOSimulator.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
+  __Pyx_AddTraceback("rvo2_3d.PyRVOSimulator.__setstate_cython__", __pyx_clineno, __pyx_lineno, __pyx_filename);
   __pyx_r = NULL;
   __Pyx_XGIVEREF(__pyx_r);
   __Pyx_RefNannyFinishContext();
@@ -7219,21 +7219,21 @@ static PyObject *__pyx_pf_6rvo23d_14PyRVOSimulator_56__setstate_cython__(CYTHON_
 }
 /* #### Code section: module_exttypes ### */
 
-static PyObject *__pyx_tp_new_6rvo23d_PyRVOSimulator(PyTypeObject *t, PyObject *a, PyObject *k) {
+static PyObject *__pyx_tp_new_6rvo2_3d_PyRVOSimulator(PyTypeObject *t, PyObject *a, PyObject *k) {
   PyObject *o;
   o = __Pyx_AllocateExtensionType(t, 0);
   if (unlikely(!o)) return 0;
-  if (unlikely(__pyx_pw_6rvo23d_14PyRVOSimulator_1__cinit__(o, a, k) < 0)) goto bad;
+  if (unlikely(__pyx_pw_6rvo2_3d_14PyRVOSimulator_1__cinit__(o, a, k) < 0)) goto bad;
   return o;
   bad:
   Py_DECREF(o); o = 0;
   return NULL;
 }
 
-static void __pyx_tp_dealloc_6rvo23d_PyRVOSimulator(PyObject *o) {
+static void __pyx_tp_dealloc_6rvo2_3d_PyRVOSimulator(PyObject *o) {
   #if CYTHON_USE_TP_FINALIZE
   if (unlikely(__Pyx_PyObject_GetSlot(o, tp_finalize, destructor)) && (!PyType_IS_GC(Py_TYPE(o)) || !__Pyx_PyObject_GC_IsFinalized(o))) {
-    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_6rvo23d_PyRVOSimulator) {
+    if (__Pyx_PyObject_GetSlot(o, tp_dealloc, destructor) == __pyx_tp_dealloc_6rvo2_3d_PyRVOSimulator) {
       if (PyObject_CallFinalizerFromDealloc(o)) return;
     }
   }
@@ -7252,59 +7252,59 @@ static void __pyx_tp_dealloc_6rvo23d_PyRVOSimulator(PyObject *o) {
   #endif
 }
 
-static PyMethodDef __pyx_methods_6rvo23d_PyRVOSimulator[] = {
-  {"addAgent", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_3addAgent, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"doStep", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_5doStep, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"getAgentAgentNeighbor", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_7getAgentAgentNeighbor, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"getAgentMaxNeighbors", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_9getAgentMaxNeighbors, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"getAgentMaxSpeed", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_11getAgentMaxSpeed, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"getAgentNeighborDist", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_13getAgentNeighborDist, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"getAgentNumAgentNeighbors", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_15getAgentNumAgentNeighbors, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"getAgentPosition", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_17getAgentPosition, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"getAgentPrefVelocity", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_19getAgentPrefVelocity, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"getAgentRadius", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_21getAgentRadius, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"getAgentTimeHorizon", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_23getAgentTimeHorizon, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"getAgentVelocity", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_25getAgentVelocity, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"getGlobalTime", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_27getGlobalTime, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"getNumAgents", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_29getNumAgents, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"getTimeStep", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_31getTimeStep, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"setAgentDefaults", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_33setAgentDefaults, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"setAgentMaxNeighbors", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_35setAgentMaxNeighbors, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"setAgentMaxSpeed", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_37setAgentMaxSpeed, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"setAgentNeighborDist", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_39setAgentNeighborDist, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"setAgentNeighborDist", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_41setAgentNeighborDist, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"setAgentPosition", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_43setAgentPosition, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"setAgentPrefVelocity", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_45setAgentPrefVelocity, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"setAgentRadius", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_47setAgentRadius, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"setAgentTimeHorizon", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_49setAgentTimeHorizon, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"setAgentVelocity", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_51setAgentVelocity, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"setTimeStep", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_53setTimeStep, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__reduce_cython__", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_55__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
-  {"__setstate_cython__", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo23d_14PyRVOSimulator_57__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+static PyMethodDef __pyx_methods_6rvo2_3d_PyRVOSimulator[] = {
+  {"addAgent", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_3addAgent, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"doStep", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_5doStep, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"getAgentAgentNeighbor", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_7getAgentAgentNeighbor, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"getAgentMaxNeighbors", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_9getAgentMaxNeighbors, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"getAgentMaxSpeed", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_11getAgentMaxSpeed, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"getAgentNeighborDist", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_13getAgentNeighborDist, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"getAgentNumAgentNeighbors", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_15getAgentNumAgentNeighbors, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"getAgentPosition", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_17getAgentPosition, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"getAgentPrefVelocity", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_19getAgentPrefVelocity, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"getAgentRadius", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_21getAgentRadius, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"getAgentTimeHorizon", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_23getAgentTimeHorizon, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"getAgentVelocity", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_25getAgentVelocity, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"getGlobalTime", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_27getGlobalTime, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"getNumAgents", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_29getNumAgents, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"getTimeStep", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_31getTimeStep, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"setAgentDefaults", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_33setAgentDefaults, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"setAgentMaxNeighbors", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_35setAgentMaxNeighbors, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"setAgentMaxSpeed", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_37setAgentMaxSpeed, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"setAgentNeighborDist", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_39setAgentNeighborDist, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"setAgentNeighborDist", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_41setAgentNeighborDist, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"setAgentPosition", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_43setAgentPosition, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"setAgentPrefVelocity", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_45setAgentPrefVelocity, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"setAgentRadius", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_47setAgentRadius, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"setAgentTimeHorizon", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_49setAgentTimeHorizon, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"setAgentVelocity", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_51setAgentVelocity, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"setTimeStep", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_53setTimeStep, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__reduce_cython__", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_55__reduce_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
+  {"__setstate_cython__", (PyCFunction)(void(*)(void))(__Pyx_PyCFunction_FastCallWithKeywords)__pyx_pw_6rvo2_3d_14PyRVOSimulator_57__setstate_cython__, __Pyx_METH_FASTCALL|METH_KEYWORDS, 0},
   {0, 0, 0, 0}
 };
 #if CYTHON_USE_TYPE_SPECS
-static PyType_Slot __pyx_type_6rvo23d_PyRVOSimulator_slots[] = {
-  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_6rvo23d_PyRVOSimulator},
-  {Py_tp_methods, (void *)__pyx_methods_6rvo23d_PyRVOSimulator},
-  {Py_tp_new, (void *)__pyx_tp_new_6rvo23d_PyRVOSimulator},
+static PyType_Slot __pyx_type_6rvo2_3d_PyRVOSimulator_slots[] = {
+  {Py_tp_dealloc, (void *)__pyx_tp_dealloc_6rvo2_3d_PyRVOSimulator},
+  {Py_tp_methods, (void *)__pyx_methods_6rvo2_3d_PyRVOSimulator},
+  {Py_tp_new, (void *)__pyx_tp_new_6rvo2_3d_PyRVOSimulator},
   {0, 0},
 };
-static PyType_Spec __pyx_type_6rvo23d_PyRVOSimulator_spec = {
-  "rvo23d.PyRVOSimulator",
-  sizeof(struct __pyx_obj_6rvo23d_PyRVOSimulator),
+static PyType_Spec __pyx_type_6rvo2_3d_PyRVOSimulator_spec = {
+  "rvo2_3d.PyRVOSimulator",
+  sizeof(struct __pyx_obj_6rvo2_3d_PyRVOSimulator),
   0,
   Py_TPFLAGS_DEFAULT|Py_TPFLAGS_HAVE_VERSION_TAG|Py_TPFLAGS_CHECKTYPES|Py_TPFLAGS_HAVE_NEWBUFFER|Py_TPFLAGS_BASETYPE,
-  __pyx_type_6rvo23d_PyRVOSimulator_slots,
+  __pyx_type_6rvo2_3d_PyRVOSimulator_slots,
 };
 #else
 
-static PyTypeObject __pyx_type_6rvo23d_PyRVOSimulator = {
+static PyTypeObject __pyx_type_6rvo2_3d_PyRVOSimulator = {
   PyVarObject_HEAD_INIT(0, 0)
-  "rvo23d.""PyRVOSimulator", /*tp_name*/
-  sizeof(struct __pyx_obj_6rvo23d_PyRVOSimulator), /*tp_basicsize*/
+  "rvo2_3d.""PyRVOSimulator", /*tp_name*/
+  sizeof(struct __pyx_obj_6rvo2_3d_PyRVOSimulator), /*tp_basicsize*/
   0, /*tp_itemsize*/
-  __pyx_tp_dealloc_6rvo23d_PyRVOSimulator, /*tp_dealloc*/
+  __pyx_tp_dealloc_6rvo2_3d_PyRVOSimulator, /*tp_dealloc*/
   0, /*tp_vectorcall_offset*/
   0, /*tp_getattr*/
   0, /*tp_setattr*/
@@ -7327,7 +7327,7 @@ static PyTypeObject __pyx_type_6rvo23d_PyRVOSimulator = {
   0, /*tp_weaklistoffset*/
   0, /*tp_iter*/
   0, /*tp_iternext*/
-  __pyx_methods_6rvo23d_PyRVOSimulator, /*tp_methods*/
+  __pyx_methods_6rvo2_3d_PyRVOSimulator, /*tp_methods*/
   0, /*tp_members*/
   0, /*tp_getset*/
   0, /*tp_base*/
@@ -7339,7 +7339,7 @@ static PyTypeObject __pyx_type_6rvo23d_PyRVOSimulator = {
   #endif
   0, /*tp_init*/
   0, /*tp_alloc*/
-  __pyx_tp_new_6rvo23d_PyRVOSimulator, /*tp_new*/
+  __pyx_tp_new_6rvo2_3d_PyRVOSimulator, /*tp_new*/
   0, /*tp_free*/
   0, /*tp_is_gc*/
   0, /*tp_bases*/
@@ -7426,26 +7426,26 @@ static int __Pyx_modinit_type_init_code(__pyx_mstatetype *__pyx_mstate) {
   __Pyx_RefNannySetupContext("__Pyx_modinit_type_init_code", 0);
   /*--- Type init code ---*/
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_6rvo23d_PyRVOSimulator = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_6rvo23d_PyRVOSimulator_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_6rvo23d_PyRVOSimulator)) __PYX_ERR(0, 69, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_6rvo23d_PyRVOSimulator_spec, __pyx_mstate->__pyx_ptype_6rvo23d_PyRVOSimulator) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_6rvo2_3d_PyRVOSimulator = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_6rvo2_3d_PyRVOSimulator_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_6rvo2_3d_PyRVOSimulator)) __PYX_ERR(0, 69, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_6rvo2_3d_PyRVOSimulator_spec, __pyx_mstate->__pyx_ptype_6rvo2_3d_PyRVOSimulator) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
   #else
-  __pyx_mstate->__pyx_ptype_6rvo23d_PyRVOSimulator = &__pyx_type_6rvo23d_PyRVOSimulator;
+  __pyx_mstate->__pyx_ptype_6rvo2_3d_PyRVOSimulator = &__pyx_type_6rvo2_3d_PyRVOSimulator;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_6rvo23d_PyRVOSimulator) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_6rvo2_3d_PyRVOSimulator) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
   #endif
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
-  PyUnstable_Object_EnableDeferredRefcount((PyObject*)__pyx_mstate->__pyx_ptype_6rvo23d_PyRVOSimulator);
+  PyUnstable_Object_EnableDeferredRefcount((PyObject*)__pyx_mstate->__pyx_ptype_6rvo2_3d_PyRVOSimulator);
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
-  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_mstate->__pyx_ptype_6rvo23d_PyRVOSimulator->tp_dictoffset && __pyx_mstate->__pyx_ptype_6rvo23d_PyRVOSimulator->tp_getattro == PyObject_GenericGetAttr)) {
-    __pyx_mstate->__pyx_ptype_6rvo23d_PyRVOSimulator->tp_getattro = PyObject_GenericGetAttr;
+  if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_mstate->__pyx_ptype_6rvo2_3d_PyRVOSimulator->tp_dictoffset && __pyx_mstate->__pyx_ptype_6rvo2_3d_PyRVOSimulator->tp_getattro == PyObject_GenericGetAttr)) {
+    __pyx_mstate->__pyx_ptype_6rvo2_3d_PyRVOSimulator->tp_getattro = PyObject_GenericGetAttr;
   }
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator, (PyObject *) __pyx_mstate->__pyx_ptype_6rvo23d_PyRVOSimulator) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
-  if (__Pyx_setup_reduce((PyObject *) __pyx_mstate->__pyx_ptype_6rvo23d_PyRVOSimulator) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator, (PyObject *) __pyx_mstate->__pyx_ptype_6rvo2_3d_PyRVOSimulator) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_mstate->__pyx_ptype_6rvo2_3d_PyRVOSimulator) < (0)) __PYX_ERR(0, 69, __pyx_L1_error)
   __Pyx_RefNannyFinishContext();
   return 0;
   __pyx_L1_error:;
@@ -7482,10 +7482,10 @@ static int __Pyx_modinit_function_import_code(__pyx_mstatetype *__pyx_mstate) {
 
 #if CYTHON_PEP489_MULTI_PHASE_INIT
 static PyObject* __pyx_pymod_create(PyObject *spec, PyModuleDef *def); /*proto*/
-static int __pyx_pymod_exec_rvo23d(PyObject* module); /*proto*/
+static int __pyx_pymod_exec_rvo2_3d(PyObject* module); /*proto*/
 static PyModuleDef_Slot __pyx_moduledef_slots[] = {
   {Py_mod_create, (void*)__pyx_pymod_create},
-  {Py_mod_exec, (void*)__pyx_pymod_exec_rvo23d},
+  {Py_mod_exec, (void*)__pyx_pymod_exec_rvo2_3d},
   #if CYTHON_COMPILING_IN_CPYTHON_FREETHREADING
   {Py_mod_gil, __Pyx_FREETHREADING_COMPATIBLE},
   #endif
@@ -7504,7 +7504,7 @@ namespace {
   #endif
   {
       PyModuleDef_HEAD_INIT,
-      "rvo23d",
+      "rvo2_3d",
       0, /* m_doc */
     #if CYTHON_USE_MODULE_STATE
       sizeof(__pyx_mstatetype), /* m_size */
@@ -7542,8 +7542,8 @@ namespace {
   #endif
 #endif
 
-__Pyx_PyMODINIT_FUNC PyInit_rvo23d(void) CYTHON_SMALL_CODE; /*proto*/
-__Pyx_PyMODINIT_FUNC PyInit_rvo23d(void)
+__Pyx_PyMODINIT_FUNC PyInit_rvo2_3d(void) CYTHON_SMALL_CODE; /*proto*/
+__Pyx_PyMODINIT_FUNC PyInit_rvo2_3d(void)
 #if CYTHON_PEP489_MULTI_PHASE_INIT
 {
   return PyModuleDef_Init(&__pyx_moduledef);
@@ -7650,7 +7650,7 @@ bad:
 }
 
 
-static CYTHON_SMALL_CODE int __pyx_pymod_exec_rvo23d(PyObject *__pyx_pyinit_module)
+static CYTHON_SMALL_CODE int __pyx_pymod_exec_rvo2_3d(PyObject *__pyx_pyinit_module)
 #endif
 {
   int stringtab_initialized = 0;
@@ -7667,7 +7667,7 @@ static CYTHON_SMALL_CODE int __pyx_pymod_exec_rvo23d(PyObject *__pyx_pyinit_modu
   #if CYTHON_PEP489_MULTI_PHASE_INIT
   if (__pyx_m) {
     if (__pyx_m == __pyx_pyinit_module) return 0;
-    PyErr_SetString(PyExc_RuntimeError, "Module 'rvo23d' has already been imported. Re-initialisation is not supported.");
+    PyErr_SetString(PyExc_RuntimeError, "Module 'rvo2_3d' has already been imported. Re-initialisation is not supported.");
     return -1;
   }
   #else
@@ -7683,7 +7683,7 @@ static CYTHON_SMALL_CODE int __pyx_pymod_exec_rvo23d(PyObject *__pyx_pyinit_modu
   #if CYTHON_USE_MODULE_STATE
   {
     int add_module_result = __Pyx_State_AddModule(__pyx_t_1, &__pyx_moduledef);
-    __pyx_t_1 = 0; /* transfer ownership from __pyx_t_1 to "rvo23d" pseudovariable */
+    __pyx_t_1 = 0; /* transfer ownership from __pyx_t_1 to "rvo2_3d" pseudovariable */
     if (unlikely((add_module_result < 0))) __PYX_ERR(0, 1, __pyx_L1_error)
     pystate_addmodule_run = 1;
   }
@@ -7711,7 +7711,7 @@ static CYTHON_SMALL_CODE int __pyx_pymod_exec_rvo23d(PyObject *__pyx_pyinit_modu
   }
   #endif
   
-__Pyx_RefNannySetupContext("PyInit_rvo23d", 0);
+__Pyx_RefNannySetupContext("PyInit_rvo2_3d", 0);
   __Pyx_init_runtime_version();
   if (__Pyx_check_binary_version(__PYX_LIMITED_VERSION_HEX, __Pyx_get_runtime_version(), CYTHON_COMPILING_IN_LIMITED_API) < (0)) __PYX_ERR(0, 1, __pyx_L1_error)
   __pyx_mstate->__pyx_empty_tuple = PyTuple_New(0); if (unlikely(!__pyx_mstate->__pyx_empty_tuple)) __PYX_ERR(0, 1, __pyx_L1_error)
@@ -7722,13 +7722,13 @@ __Pyx_RefNannySetupContext("PyInit_rvo23d", 0);
   if (__Pyx_InitConstants(__pyx_mstate) < (0)) __PYX_ERR(0, 1, __pyx_L1_error)
   stringtab_initialized = 1;
   if (__Pyx_InitGlobals() < (0)) __PYX_ERR(0, 1, __pyx_L1_error)
-  if (__pyx_module_is_main_rvo23d) {
+  if (__pyx_module_is_main_rvo2_3d) {
     if (PyObject_SetAttr(__pyx_m, __pyx_mstate_global->__pyx_n_u_name, __pyx_mstate_global->__pyx_n_u_main) < (0)) __PYX_ERR(0, 1, __pyx_L1_error)
   }
   {
     PyObject *modules = PyImport_GetModuleDict(); if (unlikely(!modules)) __PYX_ERR(0, 1, __pyx_L1_error)
-    if (!PyDict_GetItemString(modules, "rvo23d")) {
-      if (unlikely((PyDict_SetItemString(modules, "rvo23d", __pyx_m) < 0))) __PYX_ERR(0, 1, __pyx_L1_error)
+    if (!PyDict_GetItemString(modules, "rvo2_3d")) {
+      if (unlikely((PyDict_SetItemString(modules, "rvo2_3d", __pyx_m) < 0))) __PYX_ERR(0, 1, __pyx_L1_error)
     }
   }
   /*--- Builtin init code ---*/
@@ -7746,395 +7746,395 @@ __Pyx_RefNannySetupContext("PyInit_rvo23d", 0);
   (void)__Pyx_modinit_function_import_code(__pyx_mstate);
   /*--- Execution code ---*/
 
-  /* "rvo23d.pyx":81
+  /* "rvo2_3d.pyx":81
  *                                         maxSpeed, c_velocity)
  * 
  *     def addAgent(self, tuple pos, neighborDist=None,             # <<<<<<<<<<<<<<
  *                  maxNeighbors=None, timeHorizon=None,
  *                  radius=None, maxSpeed=None,
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_3addAgent, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_addAgent, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[0])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 81, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_3addAgent, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_addAgent, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[0])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 81, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[2]);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_addAgent, __pyx_t_2) < (0)) __PYX_ERR(0, 81, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_addAgent, __pyx_t_2) < (0)) __PYX_ERR(0, 81, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":105
+  /* "rvo2_3d.pyx":105
  *         return agent_nr
  * 
  *     def doStep(self):             # <<<<<<<<<<<<<<
  *         with nogil:
  *             self.thisptr.doStep()
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_5doStep, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_doStep, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[1])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 105, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_5doStep, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_doStep, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[1])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 105, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_doStep, __pyx_t_2) < (0)) __PYX_ERR(0, 105, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_doStep, __pyx_t_2) < (0)) __PYX_ERR(0, 105, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":109
+  /* "rvo2_3d.pyx":109
  *             self.thisptr.doStep()
  * 
  *     def getAgentAgentNeighbor(self, size_t agent_no, size_t neighbor_no):             # <<<<<<<<<<<<<<
  *         return self.thisptr.getAgentAgentNeighbor(agent_no, neighbor_no)
  *     def getAgentMaxNeighbors(self, size_t agent_no):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_7getAgentAgentNeighbor, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentAgentNeig, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[2])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 109, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_7getAgentAgentNeighbor, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentAgentNeig, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[2])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 109, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentAgentNeighbor, __pyx_t_2) < (0)) __PYX_ERR(0, 109, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentAgentNeighbor, __pyx_t_2) < (0)) __PYX_ERR(0, 109, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":111
+  /* "rvo2_3d.pyx":111
  *     def getAgentAgentNeighbor(self, size_t agent_no, size_t neighbor_no):
  *         return self.thisptr.getAgentAgentNeighbor(agent_no, neighbor_no)
  *     def getAgentMaxNeighbors(self, size_t agent_no):             # <<<<<<<<<<<<<<
  *         return self.thisptr.getAgentMaxNeighbors(agent_no)
  *     def getAgentMaxSpeed(self, size_t agent_no):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_9getAgentMaxNeighbors, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentMaxNeighb, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[3])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 111, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_9getAgentMaxNeighbors, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentMaxNeighb, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[3])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 111, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentMaxNeighbors, __pyx_t_2) < (0)) __PYX_ERR(0, 111, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentMaxNeighbors, __pyx_t_2) < (0)) __PYX_ERR(0, 111, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":113
+  /* "rvo2_3d.pyx":113
  *     def getAgentMaxNeighbors(self, size_t agent_no):
  *         return self.thisptr.getAgentMaxNeighbors(agent_no)
  *     def getAgentMaxSpeed(self, size_t agent_no):             # <<<<<<<<<<<<<<
  *         return self.thisptr.getAgentMaxSpeed(agent_no)
  *     def getAgentNeighborDist(self, size_t agent_no):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_11getAgentMaxSpeed, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentMaxSpeed, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[4])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 113, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_11getAgentMaxSpeed, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentMaxSpeed, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[4])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 113, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentMaxSpeed, __pyx_t_2) < (0)) __PYX_ERR(0, 113, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentMaxSpeed, __pyx_t_2) < (0)) __PYX_ERR(0, 113, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":115
+  /* "rvo2_3d.pyx":115
  *     def getAgentMaxSpeed(self, size_t agent_no):
  *         return self.thisptr.getAgentMaxSpeed(agent_no)
  *     def getAgentNeighborDist(self, size_t agent_no):             # <<<<<<<<<<<<<<
  *         return self.thisptr.getAgentNeighborDist(agent_no)
  *     def getAgentNumAgentNeighbors(self, size_t agent_no):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_13getAgentNeighborDist, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentNeighborD, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[5])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 115, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_13getAgentNeighborDist, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentNeighborD, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[5])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 115, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentNeighborDist, __pyx_t_2) < (0)) __PYX_ERR(0, 115, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentNeighborDist, __pyx_t_2) < (0)) __PYX_ERR(0, 115, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":117
+  /* "rvo2_3d.pyx":117
  *     def getAgentNeighborDist(self, size_t agent_no):
  *         return self.thisptr.getAgentNeighborDist(agent_no)
  *     def getAgentNumAgentNeighbors(self, size_t agent_no):             # <<<<<<<<<<<<<<
  *         return self.thisptr.getAgentNumAgentNeighbors(agent_no)
  *     def getAgentPosition(self, size_t agent_no):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_15getAgentNumAgentNeighbors, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentNumAgentN, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[6])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 117, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_15getAgentNumAgentNeighbors, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentNumAgentN, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[6])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 117, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentNumAgentNeighbors, __pyx_t_2) < (0)) __PYX_ERR(0, 117, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentNumAgentNeighbors, __pyx_t_2) < (0)) __PYX_ERR(0, 117, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":119
+  /* "rvo2_3d.pyx":119
  *     def getAgentNumAgentNeighbors(self, size_t agent_no):
  *         return self.thisptr.getAgentNumAgentNeighbors(agent_no)
  *     def getAgentPosition(self, size_t agent_no):             # <<<<<<<<<<<<<<
  *         cdef Vector3 pos = self.thisptr.getAgentPosition(agent_no)
  *         return pos.x(), pos.y(), pos.z()
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_17getAgentPosition, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentPosition, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[7])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 119, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_17getAgentPosition, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentPosition, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[7])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 119, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentPosition, __pyx_t_2) < (0)) __PYX_ERR(0, 119, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentPosition, __pyx_t_2) < (0)) __PYX_ERR(0, 119, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":122
+  /* "rvo2_3d.pyx":122
  *         cdef Vector3 pos = self.thisptr.getAgentPosition(agent_no)
  *         return pos.x(), pos.y(), pos.z()
  *     def getAgentPrefVelocity(self, size_t agent_no):             # <<<<<<<<<<<<<<
  *         cdef Vector3 velocity = self.thisptr.getAgentPrefVelocity(agent_no)
  *         return velocity.x(), velocity.y(), velocity.z()
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_19getAgentPrefVelocity, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentPrefVeloc, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[8])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 122, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_19getAgentPrefVelocity, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentPrefVeloc, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[8])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 122, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentPrefVelocity, __pyx_t_2) < (0)) __PYX_ERR(0, 122, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentPrefVelocity, __pyx_t_2) < (0)) __PYX_ERR(0, 122, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":125
+  /* "rvo2_3d.pyx":125
  *         cdef Vector3 velocity = self.thisptr.getAgentPrefVelocity(agent_no)
  *         return velocity.x(), velocity.y(), velocity.z()
  *     def getAgentRadius(self, size_t agent_no):             # <<<<<<<<<<<<<<
  *         return self.thisptr.getAgentRadius(agent_no)
  *     def getAgentTimeHorizon(self, size_t agent_no):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_21getAgentRadius, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentRadius, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[9])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 125, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_21getAgentRadius, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentRadius, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[9])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 125, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentRadius, __pyx_t_2) < (0)) __PYX_ERR(0, 125, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentRadius, __pyx_t_2) < (0)) __PYX_ERR(0, 125, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":127
+  /* "rvo2_3d.pyx":127
  *     def getAgentRadius(self, size_t agent_no):
  *         return self.thisptr.getAgentRadius(agent_no)
  *     def getAgentTimeHorizon(self, size_t agent_no):             # <<<<<<<<<<<<<<
  *         return self.thisptr.getAgentTimeHorizon(agent_no)
  *     def getAgentVelocity(self, size_t agent_no):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_23getAgentTimeHorizon, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentTimeHoriz, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[10])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 127, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_23getAgentTimeHorizon, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentTimeHoriz, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[10])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 127, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentTimeHorizon, __pyx_t_2) < (0)) __PYX_ERR(0, 127, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentTimeHorizon, __pyx_t_2) < (0)) __PYX_ERR(0, 127, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":129
+  /* "rvo2_3d.pyx":129
  *     def getAgentTimeHorizon(self, size_t agent_no):
  *         return self.thisptr.getAgentTimeHorizon(agent_no)
  *     def getAgentVelocity(self, size_t agent_no):             # <<<<<<<<<<<<<<
  *         cdef Vector3 velocity = self.thisptr.getAgentVelocity(agent_no)
  *         return velocity.x(), velocity.y(), velocity.z()
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_25getAgentVelocity, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentVelocity, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[11])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 129, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_25getAgentVelocity, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getAgentVelocity, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[11])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 129, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentVelocity, __pyx_t_2) < (0)) __PYX_ERR(0, 129, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getAgentVelocity, __pyx_t_2) < (0)) __PYX_ERR(0, 129, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":132
+  /* "rvo2_3d.pyx":132
  *         cdef Vector3 velocity = self.thisptr.getAgentVelocity(agent_no)
  *         return velocity.x(), velocity.y(), velocity.z()
  *     def getGlobalTime(self):             # <<<<<<<<<<<<<<
  *         return self.thisptr.getGlobalTime()
  *     def getNumAgents(self):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_27getGlobalTime, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getGlobalTime, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[12])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 132, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_27getGlobalTime, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getGlobalTime, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[12])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 132, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getGlobalTime, __pyx_t_2) < (0)) __PYX_ERR(0, 132, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getGlobalTime, __pyx_t_2) < (0)) __PYX_ERR(0, 132, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":134
+  /* "rvo2_3d.pyx":134
  *     def getGlobalTime(self):
  *         return self.thisptr.getGlobalTime()
  *     def getNumAgents(self):             # <<<<<<<<<<<<<<
  *         return self.thisptr.getNumAgents()
  *     def getTimeStep(self):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_29getNumAgents, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getNumAgents, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[13])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 134, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_29getNumAgents, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getNumAgents, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[13])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 134, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getNumAgents, __pyx_t_2) < (0)) __PYX_ERR(0, 134, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getNumAgents, __pyx_t_2) < (0)) __PYX_ERR(0, 134, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":136
+  /* "rvo2_3d.pyx":136
  *     def getNumAgents(self):
  *         return self.thisptr.getNumAgents()
  *     def getTimeStep(self):             # <<<<<<<<<<<<<<
  *         return self.thisptr.getTimeStep()
  * 
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_31getTimeStep, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getTimeStep, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[14])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 136, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_31getTimeStep, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_getTimeStep, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[14])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 136, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getTimeStep, __pyx_t_2) < (0)) __PYX_ERR(0, 136, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_getTimeStep, __pyx_t_2) < (0)) __PYX_ERR(0, 136, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":139
+  /* "rvo2_3d.pyx":139
  *         return self.thisptr.getTimeStep()
  * 
  *     def setAgentDefaults(self, float neighbor_dist, size_t max_neighbors, float time_horizon,             # <<<<<<<<<<<<<<
  *                          float radius, float max_speed,
  *                          tuple velocity=(0, 0)):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_33setAgentDefaults, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentDefaults, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[15])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 139, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_33setAgentDefaults, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentDefaults, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[15])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 139, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_2, __pyx_mstate_global->__pyx_tuple[3]);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentDefaults, __pyx_t_2) < (0)) __PYX_ERR(0, 139, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentDefaults, __pyx_t_2) < (0)) __PYX_ERR(0, 139, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":146
+  /* "rvo2_3d.pyx":146
  *                                       radius, max_speed, c_velocity)
  * 
  *     def setAgentMaxNeighbors(self, size_t agent_no, size_t max_neighbors):             # <<<<<<<<<<<<<<
  *         self.thisptr.setAgentMaxNeighbors(agent_no, max_neighbors)
  *     def setAgentMaxSpeed(self, size_t agent_no, float max_speed):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_35setAgentMaxNeighbors, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentMaxNeighb, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[16])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 146, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_35setAgentMaxNeighbors, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentMaxNeighb, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[16])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 146, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentMaxNeighbors, __pyx_t_2) < (0)) __PYX_ERR(0, 146, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentMaxNeighbors, __pyx_t_2) < (0)) __PYX_ERR(0, 146, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":148
+  /* "rvo2_3d.pyx":148
  *     def setAgentMaxNeighbors(self, size_t agent_no, size_t max_neighbors):
  *         self.thisptr.setAgentMaxNeighbors(agent_no, max_neighbors)
  *     def setAgentMaxSpeed(self, size_t agent_no, float max_speed):             # <<<<<<<<<<<<<<
  *         self.thisptr.setAgentMaxSpeed(agent_no, max_speed)
  *     def setAgentNeighborDist(self, size_t agent_no, float neighbor_dist):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_37setAgentMaxSpeed, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentMaxSpeed, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[17])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 148, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_37setAgentMaxSpeed, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentMaxSpeed, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[17])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 148, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentMaxSpeed, __pyx_t_2) < (0)) __PYX_ERR(0, 148, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentMaxSpeed, __pyx_t_2) < (0)) __PYX_ERR(0, 148, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":150
+  /* "rvo2_3d.pyx":150
  *     def setAgentMaxSpeed(self, size_t agent_no, float max_speed):
  *         self.thisptr.setAgentMaxSpeed(agent_no, max_speed)
  *     def setAgentNeighborDist(self, size_t agent_no, float neighbor_dist):             # <<<<<<<<<<<<<<
  *         self.thisptr.setAgentNeighborDist(agent_no, neighbor_dist)
  *     def setAgentNeighborDist(self, size_t agent_no, float neighbor_dist):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_39setAgentNeighborDist, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentNeighborD, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[18])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 150, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_39setAgentNeighborDist, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentNeighborD, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[18])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 150, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentNeighborDist, __pyx_t_2) < (0)) __PYX_ERR(0, 150, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentNeighborDist, __pyx_t_2) < (0)) __PYX_ERR(0, 150, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":152
+  /* "rvo2_3d.pyx":152
  *     def setAgentNeighborDist(self, size_t agent_no, float neighbor_dist):
  *         self.thisptr.setAgentNeighborDist(agent_no, neighbor_dist)
  *     def setAgentNeighborDist(self, size_t agent_no, float neighbor_dist):             # <<<<<<<<<<<<<<
  *         self.thisptr.setAgentNeighborDist(agent_no, neighbor_dist)
  *     def setAgentPosition(self, size_t agent_no, tuple position):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_41setAgentNeighborDist, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentNeighborD, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[19])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 152, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_41setAgentNeighborDist, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentNeighborD, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[19])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 152, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentNeighborDist, __pyx_t_2) < (0)) __PYX_ERR(0, 152, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentNeighborDist, __pyx_t_2) < (0)) __PYX_ERR(0, 152, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":154
+  /* "rvo2_3d.pyx":154
  *     def setAgentNeighborDist(self, size_t agent_no, float neighbor_dist):
  *         self.thisptr.setAgentNeighborDist(agent_no, neighbor_dist)
  *     def setAgentPosition(self, size_t agent_no, tuple position):             # <<<<<<<<<<<<<<
  *         cdef Vector3 c_pos = Vector3(position[0], position[1], position[2])
  *         self.thisptr.setAgentPosition(agent_no, c_pos)
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_43setAgentPosition, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentPosition, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[20])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 154, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_43setAgentPosition, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentPosition, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[20])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 154, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentPosition, __pyx_t_2) < (0)) __PYX_ERR(0, 154, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentPosition, __pyx_t_2) < (0)) __PYX_ERR(0, 154, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":157
+  /* "rvo2_3d.pyx":157
  *         cdef Vector3 c_pos = Vector3(position[0], position[1], position[2])
  *         self.thisptr.setAgentPosition(agent_no, c_pos)
  *     def setAgentPrefVelocity(self, size_t agent_no, tuple velocity):             # <<<<<<<<<<<<<<
  *         cdef Vector3 c_velocity = Vector3(velocity[0], velocity[1], velocity[2])
  *         self.thisptr.setAgentPrefVelocity(agent_no, c_velocity)
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_45setAgentPrefVelocity, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentPrefVeloc, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[21])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 157, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_45setAgentPrefVelocity, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentPrefVeloc, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[21])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 157, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentPrefVelocity, __pyx_t_2) < (0)) __PYX_ERR(0, 157, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentPrefVelocity, __pyx_t_2) < (0)) __PYX_ERR(0, 157, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":160
+  /* "rvo2_3d.pyx":160
  *         cdef Vector3 c_velocity = Vector3(velocity[0], velocity[1], velocity[2])
  *         self.thisptr.setAgentPrefVelocity(agent_no, c_velocity)
  *     def setAgentRadius(self, size_t agent_no, float radius):             # <<<<<<<<<<<<<<
  *         self.thisptr.setAgentRadius(agent_no, radius)
  *     def setAgentTimeHorizon(self, size_t agent_no, float time_horizon):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_47setAgentRadius, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentRadius, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[22])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 160, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_47setAgentRadius, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentRadius, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[22])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 160, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentRadius, __pyx_t_2) < (0)) __PYX_ERR(0, 160, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentRadius, __pyx_t_2) < (0)) __PYX_ERR(0, 160, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":162
+  /* "rvo2_3d.pyx":162
  *     def setAgentRadius(self, size_t agent_no, float radius):
  *         self.thisptr.setAgentRadius(agent_no, radius)
  *     def setAgentTimeHorizon(self, size_t agent_no, float time_horizon):             # <<<<<<<<<<<<<<
  *         self.thisptr.setAgentTimeHorizon(agent_no, time_horizon)
  *     def setAgentVelocity(self, size_t agent_no, tuple velocity):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_49setAgentTimeHorizon, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentTimeHoriz, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[23])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 162, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_49setAgentTimeHorizon, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentTimeHoriz, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[23])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 162, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentTimeHorizon, __pyx_t_2) < (0)) __PYX_ERR(0, 162, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentTimeHorizon, __pyx_t_2) < (0)) __PYX_ERR(0, 162, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":164
+  /* "rvo2_3d.pyx":164
  *     def setAgentTimeHorizon(self, size_t agent_no, float time_horizon):
  *         self.thisptr.setAgentTimeHorizon(agent_no, time_horizon)
  *     def setAgentVelocity(self, size_t agent_no, tuple velocity):             # <<<<<<<<<<<<<<
  *         cdef Vector3 c_velocity = Vector3(velocity[0], velocity[1], velocity[2])
  *         self.thisptr.setAgentVelocity(agent_no, c_velocity)
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_51setAgentVelocity, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentVelocity, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[24])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 164, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_51setAgentVelocity, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setAgentVelocity, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[24])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 164, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentVelocity, __pyx_t_2) < (0)) __PYX_ERR(0, 164, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setAgentVelocity, __pyx_t_2) < (0)) __PYX_ERR(0, 164, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":167
+  /* "rvo2_3d.pyx":167
  *         cdef Vector3 c_velocity = Vector3(velocity[0], velocity[1], velocity[2])
  *         self.thisptr.setAgentVelocity(agent_no, c_velocity)
  *     def setTimeStep(self, float time_step):             # <<<<<<<<<<<<<<
  *         self.thisptr.setTimeStep(time_step)
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_53setTimeStep, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setTimeStep, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[25])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 167, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_53setTimeStep, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator_setTimeStep, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[25])); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 167, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
   #endif
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo23d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setTimeStep, __pyx_t_2) < (0)) __PYX_ERR(0, 167, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_6rvo2_3d_PyRVOSimulator, __pyx_mstate_global->__pyx_n_u_setTimeStep, __pyx_t_2) < (0)) __PYX_ERR(0, 167, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
   /* "(tree fragment)":1
@@ -8142,7 +8142,7 @@ __Pyx_RefNannySetupContext("PyInit_rvo23d", 0);
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
  * def __setstate_cython__(self, __pyx_state):
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_55__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator___reduce_cython, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[26])); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 1, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_55__reduce_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator___reduce_cython, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[26])); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 1, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
@@ -8156,7 +8156,7 @@ __Pyx_RefNannySetupContext("PyInit_rvo23d", 0);
  * def __setstate_cython__(self, __pyx_state):             # <<<<<<<<<<<<<<
  *     raise TypeError, "no default __reduce__ due to non-trivial __cinit__"
 */
-  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo23d_14PyRVOSimulator_57__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator___setstate_cython, NULL, __pyx_mstate_global->__pyx_n_u_rvo23d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[27])); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 3, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_CyFunction_New(&__pyx_mdef_6rvo2_3d_14PyRVOSimulator_57__setstate_cython__, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_PyRVOSimulator___setstate_cython, NULL, __pyx_mstate_global->__pyx_n_u_rvo2_3d, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[27])); if (unlikely(!__pyx_t_2)) __PYX_ERR(1, 3, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   #if CYTHON_COMPILING_IN_CPYTHON && PY_VERSION_HEX >= 0x030E0000
   PyUnstable_Object_EnableDeferredRefcount(__pyx_t_2);
@@ -8164,7 +8164,7 @@ __Pyx_RefNannySetupContext("PyInit_rvo23d", 0);
   if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_setstate_cython, __pyx_t_2) < (0)) __PYX_ERR(1, 3, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-  /* "rvo23d.pyx":1
+  /* "rvo2_3d.pyx":1
  * # distutils: language = c++             # <<<<<<<<<<<<<<
  * from libcpp.vector cimport vector
  * from libcpp cimport bool
@@ -8181,7 +8181,7 @@ __Pyx_RefNannySetupContext("PyInit_rvo23d", 0);
   __Pyx_XDECREF(__pyx_t_2);
   if (__pyx_m) {
     if (__pyx_mstate->__pyx_d && stringtab_initialized) {
-      __Pyx_AddTraceback("init rvo23d", __pyx_clineno, __pyx_lineno, __pyx_filename);
+      __Pyx_AddTraceback("init rvo2_3d", __pyx_clineno, __pyx_lineno, __pyx_filename);
     }
     #if !CYTHON_USE_MODULE_STATE
     Py_CLEAR(__pyx_m);
@@ -8195,7 +8195,7 @@ __Pyx_RefNannySetupContext("PyInit_rvo23d", 0);
     }
     #endif
   } else if (!PyErr_Occurred()) {
-    PyErr_SetString(PyExc_ImportError, "init rvo23d");
+    PyErr_SetString(PyExc_ImportError, "init rvo2_3d");
   }
   __pyx_L0:;
   __Pyx_RefNannyFinishContext();
@@ -8227,7 +8227,7 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
   __Pyx_RefNannySetupContext("__Pyx_InitCachedConstants", 0);
 
-  /* "rvo23d.pyx":74
+  /* "rvo2_3d.pyx":74
  *     def __cinit__(self, float timeStep, float neighborDist, size_t maxNeighbors,
  *                   float timeHorizon, float radius,
  *                   float maxSpeed, tuple velocity=(0, 0, 0)):             # <<<<<<<<<<<<<<
@@ -8238,7 +8238,7 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[0]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[0]);
 
-  /* "rvo23d.pyx":141
+  /* "rvo2_3d.pyx":141
  *     def setAgentDefaults(self, float neighbor_dist, size_t max_neighbors, float time_horizon,
  *                          float radius, float max_speed,
  *                          tuple velocity=(0, 0)):             # <<<<<<<<<<<<<<
@@ -8249,7 +8249,7 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[1]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[1]);
 
-  /* "rvo23d.pyx":81
+  /* "rvo2_3d.pyx":81
  *                                         maxSpeed, c_velocity)
  * 
  *     def addAgent(self, tuple pos, neighborDist=None,             # <<<<<<<<<<<<<<
@@ -8260,7 +8260,7 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[2]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[2]);
 
-  /* "rvo23d.pyx":139
+  /* "rvo2_3d.pyx":139
  *         return self.thisptr.getTimeStep()
  * 
  *     def setAgentDefaults(self, float neighbor_dist, size_t max_neighbors, float time_horizon,             # <<<<<<<<<<<<<<
@@ -8318,7 +8318,7 @@ const char* const cstring = "x\332\215U\277o\333F\024\256\020\243UZ\265\251\032\
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
     #else /* compression: none (2768 bytes) */
-const char* const bytes = "?Either pass only 'pos', or pass all parameters.Error adding agent to RVO simulationNote that Cython is deliberately stricter than PEP-484 and rejects subclasses of builtin types. If you need to pass subclasses then set the 'annotation_typing' directive to False.add_notedisableenablegcisenabledno default __reduce__ due to non-trivial __cinit__src/rvo23d.pyx<stringsource>PyRVOSimulatorPyRVOSimulator.__reduce_cython__PyRVOSimulator.__setstate_cython__PyRVOSimulator.addAgentPyRVOSimulator.doStepPyRVOSimulator.getAgentAgentNeighborPyRVOSimulator.getAgentMaxNeighborsPyRVOSimulator.getAgentMaxSpeedPyRVOSimulator.getAgentNeighborDistPyRVOSimulator.getAgentNumAgentNeighborsPyRVOSimulator.getAgentPositionPyRVOSimulator.getAgentPrefVelocityPyRVOSimulator.getAgentRadiusPyRVOSimulator.getAgentTimeHorizonPyRVOSimulator.getAgentVelocityPyRVOSimulator.getGlobalTimePyRVOSimulator.getNumAgentsPyRVOSimulator.getTimeStepPyRVOSimulator.setAgentDefaultsPyRVOSimulator.setAgentMaxNeighborsPyRVOSimulator.setAgentMaxSpeedPyRVOSimulator.setAgentNeighborDistPyRVOSimulator.setAgentPositionPyRVOSimulator.setAgentPrefVelocityPyRVOSimulator.setAgentRadiusPyRVOSimulator.setAgentTimeHorizonPyRVOSimulator.setAgentVelocityPyRVOSimulator.setTimeStep__Pyx_PyDict_NextRefaddAgentagent_noagent_nrasyncio.coroutinesc_posc_velocitycline_in_tracebackdoStep__func__getAgentAgentNeighborgetAgentMaxNeighborsgetAgentMaxSpeedgetAgentNeighborDistgetAgentNumAgentNeighborsgetAgentPositiongetAgentPrefVelocitygetAgentRadiusgetAgentTimeHorizongetAgentVelocitygetGlobalTimegetNumAgentsgetTimeStep__getstate___is_coroutineitems__main__maxNeighborsmaxSpeedmax_neighborsmax_speed__module____name__neighborDistneighbor_distneighbor_nopopposposition__pyx_state__qualname__radius__reduce____reduce_cython____reduce_ex__rvo23dselfsetAgentDefaultssetAgentMaxNeighborssetAgentMaxSpeedsetAgentNeighborDistsetAgentPositionsetAgentPrefVelocitysetAgentRadiussetAgentTimeHorizonsetAgentVelocitysetTimeStep__set_name__setdefault__setstate____sets""tate_cython____test__timeHorizontimeSteptime_horizontime_stepvaluesvelocity\200A\330\010\033\2304\230x\320'8\270\001\270\021\330\010\017\210s\220\"\220D\230\003\2302\230T\240\023\240B\240a\200A\330\010\"\240'\250\021\250(\260!\2604\260x\270q\300\004\300H\310A\310Q\330\010\014\210H\320\024)\250\021\250*\260A\200A\330\010\"\240'\250\021\250(\260!\2604\260x\270q\300\004\300H\310A\310Q\330\010\014\210H\320\024%\240Q\240j\260\001\200A\340),\250A\330\010\"\240'\250\021\250(\260!\2604\260x\270q\300\004\300H\310A\310Q\330\010\014\210H\320\024%\240Q\240o\260_\300A\330&.\250k\270\021\200A\330\010\014\210H\220L\240\001\240\021\200A\330\010\014\210H\220O\2401\240J\250a\200A\330\010\014\210H\320\024(\250\001\250\032\2601\200A\330\010\014\210H\320\024)\250\021\250*\260A\200A\330\010 \240\004\240H\320,A\300\021\300!\330\010\017\210x\220r\230\024\230X\240R\240t\2508\2602\260Q\200A\330\010 \240\004\240H\320,=\270Q\270a\330\010\017\210x\220r\230\024\230X\240R\240t\2508\2602\260Q\200A\330\010\014\210H\320\024%\240Q\240j\260\001\200A\330\010\035\230W\240A\240X\250Q\250d\260(\270!\2704\270x\300q\310\001\330\010\014\210H\320\024%\240Q\240j\260\001\200A\330\r\016\330\014\020\220\010\230\007\230q\200A\330\010\017\210t\2208\230>\250\021\200A\330\010\017\210t\2208\320\0330\260\001\260\021\200A\330\010\017\210t\2208\230?\250!\2501\200A\330\010\017\210t\2208\320\0331\260\021\260*\270A\200A\330\010\017\210t\2208\230=\250\001\200A\330\010\017\210t\2208\320\0335\260Q\260a\200A\330\010\017\210t\2208\320\033,\250A\250Q\200A\330\010\017\210t\2208\320\033/\250q\260\001\200A\330\010\017\210t\2208\230<\240q\200\001\330\004\n\210+\220Q\320\004/\250q\330\0360\260\001\330\030'\240q\330\032\033\330\010\035\230W\240A\240S\250\001\250\024\250S\260\001\260\024\260S\270\001\270\021\360\006\000\t\014\210=\230\007\230u\240D\250\t\260\023\260A\330\014\022\220*\230A\230Q\340\010\013\210=\230\003\2301\330\014\027\220t\2308\2409\250A\250Q\340\014\031\230\027\240\001\240\030\250\021\250$\250h\260a\260t\2708\3001\300A""\330\014\027\220t\2308\2409\250A\250W\260A\330-;\2701\330-5\260Q\330-.\340\010\013\2109\220C\220q\330\014\022\220,\230a\230q\340\010\017\210q";
+const char* const bytes = "?Either pass only 'pos', or pass all parameters.Error adding agent to RVO simulationNote that Cython is deliberately stricter than PEP-484 and rejects subclasses of builtin types. If you need to pass subclasses then set the 'annotation_typing' directive to False.add_notedisableenablegcisenabledno default __reduce__ due to non-trivial __cinit__src/rvo2_3d.pyx<stringsource>PyRVOSimulatorPyRVOSimulator.__reduce_cython__PyRVOSimulator.__setstate_cython__PyRVOSimulator.addAgentPyRVOSimulator.doStepPyRVOSimulator.getAgentAgentNeighborPyRVOSimulator.getAgentMaxNeighborsPyRVOSimulator.getAgentMaxSpeedPyRVOSimulator.getAgentNeighborDistPyRVOSimulator.getAgentNumAgentNeighborsPyRVOSimulator.getAgentPositionPyRVOSimulator.getAgentPrefVelocityPyRVOSimulator.getAgentRadiusPyRVOSimulator.getAgentTimeHorizonPyRVOSimulator.getAgentVelocityPyRVOSimulator.getGlobalTimePyRVOSimulator.getNumAgentsPyRVOSimulator.getTimeStepPyRVOSimulator.setAgentDefaultsPyRVOSimulator.setAgentMaxNeighborsPyRVOSimulator.setAgentMaxSpeedPyRVOSimulator.setAgentNeighborDistPyRVOSimulator.setAgentPositionPyRVOSimulator.setAgentPrefVelocityPyRVOSimulator.setAgentRadiusPyRVOSimulator.setAgentTimeHorizonPyRVOSimulator.setAgentVelocityPyRVOSimulator.setTimeStep__Pyx_PyDict_NextRefaddAgentagent_noagent_nrasyncio.coroutinesc_posc_velocitycline_in_tracebackdoStep__func__getAgentAgentNeighborgetAgentMaxNeighborsgetAgentMaxSpeedgetAgentNeighborDistgetAgentNumAgentNeighborsgetAgentPositiongetAgentPrefVelocitygetAgentRadiusgetAgentTimeHorizongetAgentVelocitygetGlobalTimegetNumAgentsgetTimeStep__getstate___is_coroutineitems__main__maxNeighborsmaxSpeedmax_neighborsmax_speed__module____name__neighborDistneighbor_distneighbor_nopopposposition__pyx_state__qualname__radius__reduce____reduce_cython____reduce_ex__rvo2_3dselfsetAgentDefaultssetAgentMaxNeighborssetAgentMaxSpeedsetAgentNeighborDistsetAgentPositionsetAgentPrefVelocitysetAgentRadiussetAgentTimeHorizonsetAgentVelocitysetTimeStep__set_name__setdefault__setstate____sets""tate_cython____test__timeHorizontimeSteptime_horizontime_stepvaluesvelocity\200A\330\010\033\2304\230x\320'8\270\001\270\021\330\010\017\210s\220\"\220D\230\003\2302\230T\240\023\240B\240a\200A\330\010\"\240'\250\021\250(\260!\2604\260x\270q\300\004\300H\310A\310Q\330\010\014\210H\320\024)\250\021\250*\260A\200A\330\010\"\240'\250\021\250(\260!\2604\260x\270q\300\004\300H\310A\310Q\330\010\014\210H\320\024%\240Q\240j\260\001\200A\340),\250A\330\010\"\240'\250\021\250(\260!\2604\260x\270q\300\004\300H\310A\310Q\330\010\014\210H\320\024%\240Q\240o\260_\300A\330&.\250k\270\021\200A\330\010\014\210H\220L\240\001\240\021\200A\330\010\014\210H\220O\2401\240J\250a\200A\330\010\014\210H\320\024(\250\001\250\032\2601\200A\330\010\014\210H\320\024)\250\021\250*\260A\200A\330\010 \240\004\240H\320,A\300\021\300!\330\010\017\210x\220r\230\024\230X\240R\240t\2508\2602\260Q\200A\330\010 \240\004\240H\320,=\270Q\270a\330\010\017\210x\220r\230\024\230X\240R\240t\2508\2602\260Q\200A\330\010\014\210H\320\024%\240Q\240j\260\001\200A\330\010\035\230W\240A\240X\250Q\250d\260(\270!\2704\270x\300q\310\001\330\010\014\210H\320\024%\240Q\240j\260\001\200A\330\r\016\330\014\020\220\010\230\007\230q\200A\330\010\017\210t\2208\230>\250\021\200A\330\010\017\210t\2208\320\0330\260\001\260\021\200A\330\010\017\210t\2208\230?\250!\2501\200A\330\010\017\210t\2208\320\0331\260\021\260*\270A\200A\330\010\017\210t\2208\230=\250\001\200A\330\010\017\210t\2208\320\0335\260Q\260a\200A\330\010\017\210t\2208\320\033,\250A\250Q\200A\330\010\017\210t\2208\320\033/\250q\260\001\200A\330\010\017\210t\2208\230<\240q\200\001\330\004\n\210+\220Q\320\004/\250q\330\0360\260\001\330\030'\240q\330\032\033\330\010\035\230W\240A\240S\250\001\250\024\250S\260\001\260\024\260S\270\001\270\021\360\006\000\t\014\210=\230\007\230u\240D\250\t\260\023\260A\330\014\022\220*\230A\230Q\340\010\013\210=\230\003\2301\330\014\027\220t\2308\2409\250A\250Q\340\014\031\230\027\240\001\240\030\250\021\250$\250h\260a\260t\2708\3001\300A""\330\014\027\220t\2308\2409\250A\250W\260A\330-;\2701\330-5\260Q\330-.\340\010\013\2109\220C\220q\330\014\022\220,\230a\230q\340\010\017\210q";
     PyObject *data = NULL;
     CYTHON_UNUSED_VAR(__Pyx_DecompressString);
     #endif
@@ -8428,132 +8428,132 @@ static int __Pyx_CreateCodeObjects(__pyx_mstatetype *__pyx_mstate) {
   {
     const __Pyx_PyCode_New_function_description descr = {8, 0, 0, 11, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 81};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_pos, __pyx_mstate->__pyx_n_u_neighborDist, __pyx_mstate->__pyx_n_u_maxNeighbors, __pyx_mstate->__pyx_n_u_timeHorizon, __pyx_mstate->__pyx_n_u_radius, __pyx_mstate->__pyx_n_u_maxSpeed, __pyx_mstate->__pyx_n_u_velocity, __pyx_mstate->__pyx_n_u_c_pos, __pyx_mstate->__pyx_n_u_c_velocity, __pyx_mstate->__pyx_n_u_agent_nr};
-    __pyx_mstate_global->__pyx_codeobj_tab[0] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_addAgent, __pyx_mstate->__pyx_kp_b_iso88591_q_0_q_WAS_S_S_uD_A_AQ_1_t89AQ_h, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[0])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[0] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_addAgent, __pyx_mstate->__pyx_kp_b_iso88591_q_0_q_WAS_S_S_uD_A_AQ_1_t89AQ_h, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[0])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 105};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
-    __pyx_mstate_global->__pyx_codeobj_tab[1] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_doStep, __pyx_mstate->__pyx_kp_b_iso88591_A_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[1])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[1] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_doStep, __pyx_mstate->__pyx_kp_b_iso88591_A_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[1])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 109};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no, __pyx_mstate->__pyx_n_u_neighbor_no};
-    __pyx_mstate_global->__pyx_codeobj_tab[2] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_getAgentAgentNeighbor, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_1_A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[2])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[2] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_getAgentAgentNeighbor, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_1_A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[2])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 111};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no};
-    __pyx_mstate_global->__pyx_codeobj_tab[3] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_getAgentMaxNeighbors, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_0, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[3])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[3] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_getAgentMaxNeighbors, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_0, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[3])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 113};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no};
-    __pyx_mstate_global->__pyx_codeobj_tab[4] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_getAgentMaxSpeed, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_AQ, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[4])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[4] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_getAgentMaxSpeed, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_AQ, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[4])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 115};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no};
-    __pyx_mstate_global->__pyx_codeobj_tab[5] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_getAgentNeighborDist, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_0, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[5])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[5] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_getAgentNeighborDist, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_0, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[5])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 117};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no};
-    __pyx_mstate_global->__pyx_codeobj_tab[6] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_getAgentNumAgentNeighbors, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_5Qa, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[6])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[6] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_getAgentNumAgentNeighbors, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_5Qa, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[6])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 119};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no, __pyx_mstate->__pyx_n_u_pos};
-    __pyx_mstate_global->__pyx_codeobj_tab[7] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_getAgentPosition, __pyx_mstate->__pyx_kp_b_iso88591_A_4x_8_s_D_2T_Ba, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[7])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[7] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_getAgentPosition, __pyx_mstate->__pyx_kp_b_iso88591_A_4x_8_s_D_2T_Ba, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[7])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 122};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no, __pyx_mstate->__pyx_n_u_velocity};
-    __pyx_mstate_global->__pyx_codeobj_tab[8] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_getAgentPrefVelocity, __pyx_mstate->__pyx_kp_b_iso88591_A_H_A_xr_XRt82Q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[8])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[8] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_getAgentPrefVelocity, __pyx_mstate->__pyx_kp_b_iso88591_A_H_A_xr_XRt82Q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[8])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 125};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no};
-    __pyx_mstate_global->__pyx_codeobj_tab[9] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_getAgentRadius, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[9])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[9] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_getAgentRadius, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[9])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 127};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no};
-    __pyx_mstate_global->__pyx_codeobj_tab[10] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_getAgentTimeHorizon, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[10])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[10] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_getAgentTimeHorizon, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[10])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 129};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no, __pyx_mstate->__pyx_n_u_velocity};
-    __pyx_mstate_global->__pyx_codeobj_tab[11] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_getAgentVelocity, __pyx_mstate->__pyx_kp_b_iso88591_A_H_Qa_xr_XRt82Q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[11])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[11] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_getAgentVelocity, __pyx_mstate->__pyx_kp_b_iso88591_A_H_Qa_xr_XRt82Q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[11])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 132};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
-    __pyx_mstate_global->__pyx_codeobj_tab[12] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_getGlobalTime, __pyx_mstate->__pyx_kp_b_iso88591_A_t8, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[12])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[12] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_getGlobalTime, __pyx_mstate->__pyx_kp_b_iso88591_A_t8, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[12])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 134};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
-    __pyx_mstate_global->__pyx_codeobj_tab[13] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_getNumAgents, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_2, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[13])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[13] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_getNumAgents, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_2, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[13])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 136};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
-    __pyx_mstate_global->__pyx_codeobj_tab[14] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_getTimeStep, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_q_2, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[14])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[14] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_getTimeStep, __pyx_mstate->__pyx_kp_b_iso88591_A_t8_q_2, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[14])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {7, 0, 0, 8, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 139};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_neighbor_dist, __pyx_mstate->__pyx_n_u_max_neighbors, __pyx_mstate->__pyx_n_u_time_horizon, __pyx_mstate->__pyx_n_u_radius, __pyx_mstate->__pyx_n_u_max_speed, __pyx_mstate->__pyx_n_u_velocity, __pyx_mstate->__pyx_n_u_c_velocity};
-    __pyx_mstate_global->__pyx_codeobj_tab[15] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_setAgentDefaults, __pyx_mstate->__pyx_kp_b_iso88591_A_A_4xq_HAQ_H_Qo_A_k, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[15])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[15] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_setAgentDefaults, __pyx_mstate->__pyx_kp_b_iso88591_A_A_4xq_HAQ_H_Qo_A_k, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[15])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 146};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no, __pyx_mstate->__pyx_n_u_max_neighbors};
-    __pyx_mstate_global->__pyx_codeobj_tab[16] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_setAgentMaxNeighbors, __pyx_mstate->__pyx_kp_b_iso88591_A_H_A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[16])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[16] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_setAgentMaxNeighbors, __pyx_mstate->__pyx_kp_b_iso88591_A_H_A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[16])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 148};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no, __pyx_mstate->__pyx_n_u_max_speed};
-    __pyx_mstate_global->__pyx_codeobj_tab[17] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_setAgentMaxSpeed, __pyx_mstate->__pyx_kp_b_iso88591_A_H_Qj, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[17])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[17] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_setAgentMaxSpeed, __pyx_mstate->__pyx_kp_b_iso88591_A_H_Qj, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[17])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 150};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no, __pyx_mstate->__pyx_n_u_neighbor_dist};
-    __pyx_mstate_global->__pyx_codeobj_tab[18] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_setAgentNeighborDist, __pyx_mstate->__pyx_kp_b_iso88591_A_H_A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[18])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[18] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_setAgentNeighborDist, __pyx_mstate->__pyx_kp_b_iso88591_A_H_A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[18])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 152};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no, __pyx_mstate->__pyx_n_u_neighbor_dist};
-    __pyx_mstate_global->__pyx_codeobj_tab[19] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_setAgentNeighborDist, __pyx_mstate->__pyx_kp_b_iso88591_A_H_A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[19])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[19] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_setAgentNeighborDist, __pyx_mstate->__pyx_kp_b_iso88591_A_H_A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[19])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 154};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no, __pyx_mstate->__pyx_n_u_position, __pyx_mstate->__pyx_n_u_c_pos};
-    __pyx_mstate_global->__pyx_codeobj_tab[20] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_setAgentPosition, __pyx_mstate->__pyx_kp_b_iso88591_A_WAXQd_4xq_H_Qj, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[20])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[20] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_setAgentPosition, __pyx_mstate->__pyx_kp_b_iso88591_A_WAXQd_4xq_H_Qj, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[20])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 157};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no, __pyx_mstate->__pyx_n_u_velocity, __pyx_mstate->__pyx_n_u_c_velocity};
-    __pyx_mstate_global->__pyx_codeobj_tab[21] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_setAgentPrefVelocity, __pyx_mstate->__pyx_kp_b_iso88591_A_4xq_HAQ_H_A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[21])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[21] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_setAgentPrefVelocity, __pyx_mstate->__pyx_kp_b_iso88591_A_4xq_HAQ_H_A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[21])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 160};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no, __pyx_mstate->__pyx_n_u_radius};
-    __pyx_mstate_global->__pyx_codeobj_tab[22] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_setAgentRadius, __pyx_mstate->__pyx_kp_b_iso88591_A_HO1Ja, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[22])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[22] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_setAgentRadius, __pyx_mstate->__pyx_kp_b_iso88591_A_HO1Ja, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[22])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 162};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no, __pyx_mstate->__pyx_n_u_time_horizon};
-    __pyx_mstate_global->__pyx_codeobj_tab[23] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_setAgentTimeHorizon, __pyx_mstate->__pyx_kp_b_iso88591_A_H_1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[23])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[23] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_setAgentTimeHorizon, __pyx_mstate->__pyx_kp_b_iso88591_A_H_1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[23])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 4, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 164};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_agent_no, __pyx_mstate->__pyx_n_u_velocity, __pyx_mstate->__pyx_n_u_c_velocity};
-    __pyx_mstate_global->__pyx_codeobj_tab[24] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_setAgentVelocity, __pyx_mstate->__pyx_kp_b_iso88591_A_4xq_HAQ_H_Qj, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[24])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[24] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_setAgentVelocity, __pyx_mstate->__pyx_kp_b_iso88591_A_4xq_HAQ_H_Qj, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[24])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 167};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_time_step};
-    __pyx_mstate_global->__pyx_codeobj_tab[25] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo23d_pyx, __pyx_mstate->__pyx_n_u_setTimeStep, __pyx_mstate->__pyx_kp_b_iso88591_A_HL, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[25])) goto bad;
+    __pyx_mstate_global->__pyx_codeobj_tab[25] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_rvo2_3d_pyx, __pyx_mstate->__pyx_n_u_setTimeStep, __pyx_mstate->__pyx_kp_b_iso88591_A_HL, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[25])) goto bad;
   }
   {
     const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 1};

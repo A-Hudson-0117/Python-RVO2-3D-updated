@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 
-import rvo23d
+import rvo2_3d
 
 timeStep = 1/60.
 neighborDist = 1.5
@@ -10,7 +10,7 @@ radius = 2
 maxSpeed = 0.4
 velocity = (1, 1, 1)
 
-sim = rvo23d.PyRVOSimulator(timeStep, neighborDist, maxNeighbors, timeHorizon, radius, maxSpeed, velocity)
+sim = rvo2_3d.PyRVOSimulator(timeStep, neighborDist, maxNeighbors, timeHorizon, radius, maxSpeed, velocity)
 
 a0 = sim.addAgent((0, 0, 0), neighborDist, maxNeighbors, timeHorizon, radius, maxSpeed, (0, 0, 0))
 a1 = sim.addAgent((1, 0, 0), neighborDist, maxNeighbors, timeHorizon, radius, maxSpeed, (0, 0, 0))

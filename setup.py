@@ -6,13 +6,13 @@ import os.path
 import subprocess
 
 
-class BuildRvo23DExt(_build_ext):
-    """Builds RVO23D before our module."""
+class BuildRVO2_3DExt(_build_ext):
+    """Builds RVO2_3D before our module."""
 
     def run(self):
-        # Build RVO23D
+        # Build RVO2_3D
 
-        build_dir = os.path.abspath('build/RVO23D')
+        build_dir = os.path.abspath('build/RVO2_3D')
         if not os.path.exists(build_dir):
             os.makedirs(build_dir)
 
@@ -41,29 +41,29 @@ class BuildRvo23DExt(_build_ext):
 # MSVC on windows
 if os.name == 'nt':
     extensions = [
-        Extension('rvo23d', ['src/rvo23d.pyx'],
+        Extension('rvo2_3d', ['src/rvo2_3d.pyx'],
               include_dirs=['src'],
               libraries=['RVO'],
-              library_dirs=['build/RVO23D/src/Release'],
+              library_dirs=['build/RVO2_3D/src/Release'],
               extra_compile_args=[],
 	      extra_link_args=[]),
 ]
 # GCC on linux
 else:
     extensions = [
-        Extension('rvo23d', ['src/rvo23d.pyx'],
+        Extension('rvo2_3d', ['src/rvo2_3d.pyx'],
               include_dirs=['src'],
               libraries=['RVO'],
-              library_dirs=['build/RVO23D/src'],
+              library_dirs=['build/RVO2_3D/src'],
               extra_compile_args=['-fPIC'],
 	      extra_link_args=[]),
 ]
 
 setup(
-    name="pyrvo23d",
+    name="pyrvo2_3d",
     version='0.1.0',
     ext_modules=cythonize(extensions),
-    cmdclass={'build_ext': BuildRvo23DExt},
+    cmdclass={'build_ext': BuildRVO2_3DExt},
     classifiers=[
         'Development Status :: 5 - Production/Stable',
         'Intended Audience :: Developers',
