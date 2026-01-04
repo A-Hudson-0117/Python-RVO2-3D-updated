@@ -13,7 +13,7 @@ cdef extern from "Vector3.h" namespace "RVO":
 
 
 cdef extern from "RVOSimulator.h" namespace "RVO":
-    cdef const size_t RVO_ERROR
+    cdef const size_t RVO3D_ERROR
 
 
 cdef extern from "RVOSimulator.h" namespace "RVO":
@@ -97,7 +97,7 @@ cdef class PyRVOSimulator:
                                              radius, maxSpeed,
                                              c_velocity)
 
-        if agent_nr == RVO_ERROR:
+        if agent_nr == RVO3D_ERROR:
             raise RuntimeError('Error adding agent to RVO simulation')
 
         return agent_nr

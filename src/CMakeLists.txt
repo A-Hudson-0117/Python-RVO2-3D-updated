@@ -34,15 +34,18 @@ set(RVO_HEADERS
 	API.h
 	RVO.h
 	RVOSimulator.h
-	Vector3.h)
+	Vector3.h
+	Export.h)
 
 set(RVO_SOURCES
-	Agent.cpp
+	Agent.cc
 	Agent.h
-	Definitions.h
-	KdTree.cpp
+	KdTree.cc
 	KdTree.h
-	RVOSimulator.cpp)
+	RVOSimulator.cc
+	Vector3.cc
+	Plane.cc
+	Export.cc)
 
 add_library(RVO ${RVO_HEADERS} ${RVO_SOURCES})
 
